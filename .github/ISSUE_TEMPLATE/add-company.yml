@@ -1,0 +1,119 @@
+name: Add a Company
+description: Request the addition of a new company to the directory
+title: "Add: [Company Name]"
+labels: ["new-company", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing! Please fill in as much information as you can verify.
+        All submissions are reviewed for accuracy before being added.
+
+  - type: input
+    id: company-name
+    attributes:
+      label: Company Name
+      description: The official registered name of the company
+      placeholder: "e.g., Leapfrog Technology"
+    validations:
+      required: true
+
+  - type: input
+    id: website
+    attributes:
+      label: Official Website
+      description: The company's primary website URL
+      placeholder: "https://example.com"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Primary Category
+      description: Select the most appropriate primary category
+      options:
+        - Artificial Intelligence / Machine Learning
+        - FinTech / Payments
+        - HealthTech / Telemedicine
+        - EdTech / E-Learning
+        - Cybersecurity
+        - IT Outsourcing / BPO
+        - SaaS / Product
+        - E-Commerce / Logistics
+        - Data Science / Analytics
+        - Blockchain / Web3
+        - Gaming
+        - AgriTech
+        - HRTech
+        - IoT / Embedded Systems
+        - Cloud / DevOps
+        - Digital Agency / Web Development
+        - Enterprise Software
+        - Telecom / ISP
+        - Other
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: nepal-connection
+    attributes:
+      label: Nepal Connection
+      description: Check all that apply
+      options:
+        - label: Headquartered in Nepal
+        - label: Has a software/engineering office in Nepal
+        - label: Has a development center in Nepal
+        - label: Employs software engineers in Nepal
+        - label: Founded or co-founded by a Nepali founder
+        - label: International company with engineering operations in Nepal
+        - label: Outsourcing company operating from Nepal
+        - label: Remote-first with significant Nepal engineering presence
+
+  - type: input
+    id: headquarters
+    attributes:
+      label: Headquarters
+      placeholder: "Kathmandu, Nepal"
+
+  - type: input
+    id: nepal-office
+    attributes:
+      label: Nepal Office Location (if different from HQ)
+      placeholder: "Lalitpur, Nepal"
+
+  - type: input
+    id: founded
+    attributes:
+      label: Year Founded
+      placeholder: "2015"
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Brief Description
+      description: 1–3 sentences describing what the company does
+      placeholder: "Describe the company's main products, services, or mission."
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Verification Sources
+      description: Links to public sources that verify the above information (minimum 1, ideally 2+)
+      placeholder: |
+        1. https://company-official-website.com
+        2. https://linkedin.com/company/company-name
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have verified this information through at least one reliable public source
+          required: true
+        - label: This is not a fake or fraudulent company
+          required: true

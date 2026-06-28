@@ -1,0 +1,63 @@
+name: Update a Company
+description: Request an update to existing company information
+title: "Update: [Company Name]"
+labels: ["update", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to report outdated or incomplete information about an existing company.
+
+  - type: input
+    id: company-name
+    attributes:
+      label: Company Name
+      description: The name of the company to update
+      placeholder: "e.g., Leapfrog Technology"
+    validations:
+      required: true
+
+  - type: input
+    id: company-page
+    attributes:
+      label: Link to Company Page
+      description: Link to the company's page in this repository
+      placeholder: "https://github.com/your-org/it-companies-in-nepal/blob/main/companies/leapfrog-technology.md"
+
+  - type: input
+    id: field
+    attributes:
+      label: Field to Update
+      description: Which specific field needs updating?
+      placeholder: "e.g., Website URL, Number of Employees, Headquarters"
+    validations:
+      required: true
+
+  - type: input
+    id: current-value
+    attributes:
+      label: Current (Incorrect) Value
+      placeholder: "The current value in the repository"
+
+  - type: input
+    id: new-value
+    attributes:
+      label: New (Correct) Value
+      placeholder: "The correct updated value"
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: Source for New Value
+      description: Link to the public source that confirms the correct value
+      placeholder: "https://official-source-url.com"
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-notes
+    attributes:
+      label: Additional Notes
+      description: Any additional context or explanation

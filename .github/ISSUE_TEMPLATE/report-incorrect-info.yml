@@ -1,0 +1,62 @@
+name: Report Incorrect Information
+description: Flag incorrect, misleading, or harmful information about a company
+title: "Incorrect Info: [Company Name]"
+labels: ["incorrect-info", "urgent"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to report incorrect, outdated, or potentially harmful information.
+        For privacy or security concerns, please follow the [Security Policy](../SECURITY.md).
+
+  - type: input
+    id: company-name
+    attributes:
+      label: Company Name
+      placeholder: "e.g., Leapfrog Technology"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue-type
+    attributes:
+      label: Type of Issue
+      options:
+        - Factually incorrect information
+        - Outdated information
+        - Company should not be listed (fraudulent / inactive / other)
+        - Privacy concern
+        - Missing important information
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Issue
+      description: What is incorrect and why?
+      placeholder: "The headquarters address listed is wrong. The company moved to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: correct-value
+    attributes:
+      label: Correct Information
+      description: What should the correct information be?
+
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Link to a reliable source that supports your report
+      placeholder: "https://reliable-source.com"
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have verified this information through a reliable public source
+          required: true

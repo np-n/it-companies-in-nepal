@@ -1,0 +1,146 @@
+[
+  {
+    "id": "artificial-intelligence",
+    "name": "Artificial Intelligence",
+    "description": "Companies building AI-powered products, machine learning models, computer vision, NLP, generative AI, and enterprise AI platforms.",
+    "icon": "🤖",
+    "page": "categories/artificial-intelligence.md",
+    "related": ["machine-learning", "generative-ai", "data-annotation", "data-science"]
+  },
+  {
+    "id": "fintech",
+    "name": "FinTech",
+    "description": "Digital payment platforms, mobile wallets, digital banking, remittance, lending technology, and financial infrastructure companies.",
+    "icon": "💳",
+    "page": "categories/fintech.md",
+    "related": ["insurance-tech", "blockchain-web3"]
+  },
+  {
+    "id": "healthtech",
+    "name": "HealthTech",
+    "description": "Telemedicine platforms, healthcare analytics, electronic health records, mental health apps, and digital healthcare infrastructure.",
+    "icon": "🏥",
+    "page": "categories/healthtech.md",
+    "related": ["data-science"]
+  },
+  {
+    "id": "edtech",
+    "name": "EdTech",
+    "description": "Learning management systems, programming education, online schools, e-learning platforms, and educational content technology.",
+    "icon": "📚",
+    "page": "categories/edtech.md",
+    "related": ["artificial-intelligence", "saas-product"]
+  },
+  {
+    "id": "cybersecurity",
+    "name": "Cybersecurity",
+    "description": "Vulnerability assessment, penetration testing, SOC operations, IS audits, managed security services, and DevSecOps companies.",
+    "icon": "🔒",
+    "page": "categories/cybersecurity.md",
+    "related": ["cloud-devops"]
+  },
+  {
+    "id": "outsourcing",
+    "name": "IT Outsourcing",
+    "description": "Software development outsourcing, staff augmentation, BPO, dedicated development teams, and managed IT services.",
+    "icon": "🌐",
+    "page": "categories/outsourcing.md",
+    "related": ["web-development", "mobile-development"]
+  },
+  {
+    "id": "saas-product",
+    "name": "SaaS & Product",
+    "description": "Cloud software products, SaaS platforms, enterprise applications, and B2B/B2C product companies.",
+    "icon": "☁️",
+    "page": "categories/saas-product.md",
+    "related": ["enterprise-software", "cloud-devops"]
+  },
+  {
+    "id": "ecommerce",
+    "name": "E-Commerce",
+    "description": "Online marketplaces, retail platforms, food delivery apps, and digital commerce infrastructure.",
+    "icon": "🛒",
+    "page": "categories/ecommerce-logistics.md",
+    "related": ["logistics-mobility"]
+  },
+  {
+    "id": "logistics-mobility",
+    "name": "Logistics & Mobility",
+    "description": "Ride-sharing, delivery platforms, logistics management, fleet tracking, and mobility-as-a-service companies.",
+    "icon": "🚚",
+    "page": "categories/ecommerce-logistics.md",
+    "related": ["ecommerce"]
+  },
+  {
+    "id": "data-science",
+    "name": "Data Science & Analytics",
+    "description": "Business intelligence, data warehousing, predictive analytics, data engineering, and big data platforms.",
+    "icon": "📊",
+    "page": "categories/data-science.md",
+    "related": ["artificial-intelligence", "machine-learning"]
+  },
+  {
+    "id": "blockchain-web3",
+    "name": "Blockchain & Web3",
+    "description": "Blockchain solutions, smart contracts, DeFi protocols, NFT platforms, and decentralized application development.",
+    "icon": "⛓️",
+    "page": "categories/blockchain-web3.md",
+    "related": ["fintech"]
+  },
+  {
+    "id": "gaming",
+    "name": "Gaming",
+    "description": "Mobile game studios, game development companies, esports platforms, and interactive entertainment.",
+    "icon": "🎮",
+    "page": "categories/gaming.md",
+    "related": []
+  },
+  {
+    "id": "agritech",
+    "name": "AgriTech",
+    "description": "Precision agriculture, farm-to-market platforms, agricultural IoT, crop management technology, and rural finance solutions.",
+    "icon": "🌾",
+    "page": "categories/agritech.md",
+    "related": ["iot-embedded"]
+  },
+  {
+    "id": "hrtech",
+    "name": "HRTech",
+    "description": "Human resource management systems, payroll software, attendance management, recruitment platforms, and employee engagement tools.",
+    "icon": "👥",
+    "page": "categories/hrtech.md",
+    "related": ["saas-product", "enterprise-software"]
+  },
+  {
+    "id": "iot-embedded",
+    "name": "IoT & Embedded Systems",
+    "description": "Internet of Things devices, embedded software, smart home/office automation, industrial IoT, and hardware engineering.",
+    "icon": "🔌",
+    "page": "categories/iot-embedded.md",
+    "related": ["artificial-intelligence"]
+  },
+  {
+    "id": "cloud-devops",
+    "name": "Cloud & DevOps",
+    "description": "Cloud architecture, DevOps consulting, CI/CD, infrastructure as code, Kubernetes, and managed cloud services.",
+    "icon": "⚙️",
+    "page": "categories/cloud-devops.md",
+    "related": ["cybersecurity", "saas-product"]
+  },
+  {
+    "id": "digital-agency",
+    "name": "Digital Agencies",
+    "description": "Full-service digital agencies offering UI/UX design, web development, mobile development, SEO, and digital marketing.",
+    "icon": "🎨",
+    "page": "categories/digital-agencies.md",
+    "related": ["web-development", "mobile-development"]
+  },
+  {
+    "id": "enterprise-software",
+    "name": "Enterprise Software",
+    "description": "ERP systems, CRM platforms, custom enterprise applications, and large-scale business software solutions.",
+    "icon": "🏢",
+    "page": "categories/enterprise-software.md",
+    "related": ["saas-product"]
+  }
+]

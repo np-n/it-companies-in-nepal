@@ -1,0 +1,3356 @@
+[
+  {
+    "name": "Agile",
+    "slug": "agile",
+    "website": "https://agilenepal.com",
+    "description": "IT outsourcing and software development company providing technology solutions from Kathmandu.",
+    "categories": [
+      "outsourcing"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "software"
+    ]
+  },
+  {
+    "name": "Agileworks",
+    "slug": "agileworks",
+    "website": "https://agileworks.com.np",
+    "description": "Software development company based in Kathmandu delivering web and mobile application solutions for clients across multiple industries.",
+    "categories": [
+      "web-development",
+      "mobile-development"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "web",
+      "mobile",
+      "software"
+    ]
+  },
+  {
+    "name": "Agora IT",
+    "slug": "agora-it",
+    "website": "https://agorait.com.np",
+    "description": "IT outsourcing company based in Kathmandu delivering software development and technology services.",
+    "categories": [
+      "outsourcing"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "software"
+    ]
+  },
+  {
+    "name": "AITD International",
+    "slug": "aitd-international",
+    "website": "https://aitd.com.np",
+    "description": "IT outsourcing and professional services company based in Kathmandu serving global clients.",
+    "categories": [
+      "outsourcing"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "it-services"
+    ]
+  },
+  {
+    "name": "Amnil Technology",
+    "slug": "amnil-technology",
+    "website": "https://amniltech.com",
+    "description": "IT outsourcing and AI solutions company based in Kathmandu, delivering software products and data services.",
+    "categories": [
+      "outsourcing",
+      "artificial-intelligence"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "ai",
+      "software"
+    ]
+  },
+  {
+    "name": "aQysta",
+    "slug": "aqysta",
+    "website": "https://aqysta.com",
+    "description": "AgriTech startup developing low-cost, hydro-powered irrigation pumps and water management solutions for smallholder farmers in Nepal and emerging markets.",
+    "categories": [
+      "agritech",
+      "iot-embedded"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2013,
+    "employees_nepal": null,
+    "linkedin": "https://www.linkedin.com/company/aqysta",
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "irrigation",
+      "agritech",
+      "water",
+      "hardware"
+    ]
+  },
+  {
+    "name": "Bhoos",
+    "slug": "bhoos",
+    "website": "https://bhoos.com",
+    "description": "Mobile game studio known for creating digital versions of traditional Nepali card games including Call Break Premier League and Marriage, with millions of downloads globally.",
+    "categories": [
+      "gaming"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2018,
+    "employees_nepal": "10-50",
+    "linkedin": "https://www.linkedin.com/company/bhoos",
+    "github": "https://github.com/bhoos",
+    "careers": "https://bhoos.com/careers",
+    "verified": true,
+    "tags": [
+      "mobile-games",
+      "card-games",
+      "call-break",
+      "marriage-game"
+    ]
+  },
+  {
+    "name": "Bottle Technology",
+    "slug": "bottle-technology",
+    "website": "https://bottletechnology.com.np",
+    "description": "FinTech company working at the intersection of AI, behavioral economics, and IoT to deliver digital payment solutions and alternative finance products in Nepal.",
+    "categories": [
+      "fintech",
+      "artificial-intelligence",
+      "iot-embedded"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2018,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "fintech",
+      "AI",
+      "IoT",
+      "payments",
+      "alternative-finance"
+    ]
+  },
+  {
+    "name": "Brain Digit IT Solutions",
+    "slug": "brain-digit-it",
+    "website": "https://braind.com.np",
+    "description": "IT solutions company providing software development, web applications, and technology consulting services from Kathmandu, Nepal.",
+    "categories": [
+      "web-development",
+      "enterprise-software"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "software",
+      "web",
+      "IT-solutions"
+    ]
+  },
+  {
+    "name": "Brand IT",
+    "slug": "brand-it",
+    "website": "https://branditnepal.com",
+    "description": "Digital agency based in Kathmandu offering branding, web design, and digital marketing services.",
+    "categories": [
+      "digital-agencies"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "branding",
+      "digital-marketing",
+      "web-design"
+    ]
+  },
+  {
+    "name": "Burja Studios",
+    "slug": "burja-studios",
+    "website": "https://burjastudios.com",
+    "description": "Mobile game studio creating digital versions of traditional Nepali board games including Kauda, Jhandi Munda, and Langur Burja for global audiences.",
+    "categories": [
+      "gaming"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "mobile-games",
+      "board-games",
+      "traditional-games"
+    ]
+  },
+  {
+    "name": "CAS Total Solutions",
+    "slug": "cas-total-solutions",
+    "website": "https://cas.com.np",
+    "description": "Data analytics and AI solutions provider offering real-time analytics, predictive modeling, and AI-powered automation to businesses across Nepal.",
+    "categories": [
+      "data-science",
+      "artificial-intelligence"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "analytics",
+      "AI",
+      "data-science",
+      "predictive-modeling"
+    ]
+  },
+  {
+    "name": "City Tech",
+    "slug": "city-tech",
+    "website": "https://citytech.com.np",
+    "description": "IT services company based in Kathmandu providing technology solutions and support services.",
+    "categories": [
+      "it-services"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "it-services",
+      "support"
+    ]
+  },
+  {
+    "name": "Cloco",
+    "slug": "cloco",
+    "website": "https://cloco.com.np",
+    "description": "Custom software development company with 1,200+ completed projects and 70+ clients across 12+ industries, delivering quality solutions from Kathmandu.",
+    "categories": [
+      "web-development",
+      "mobile-development",
+      "enterprise-software"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": "50-200",
+    "linkedin": "https://www.linkedin.com/company/clocoltd",
+    "github": null,
+    "careers": "https://cloco.com.np/careers",
+    "verified": true,
+    "tags": [
+      "custom-software",
+      "web",
+      "mobile",
+      "outsourcing"
+    ]
+  },
+  {
+    "name": "CloudFactory",
+    "slug": "cloudfactory",
+    "website": "https://www.cloudfactory.com",
+    "description": "Global AI data operations company providing human-in-the-loop data annotation, model validation, and content moderation for 700+ enterprise clients. Founded in Kathmandu with a social mission.",
+    "categories": [
+      "artificial-intelligence",
+      "data-annotation",
+      "outsourcing"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "enterprise",
+    "founded": 2010,
+    "employees_global": "5000+",
+    "employees_nepal": "3000+",
+    "linkedin": "https://www.linkedin.com/company/cloudfactory",
+    "github": "https://github.com/cloudfactory",
+    "careers": "https://www.cloudfactory.com/careers",
+    "verified": true,
+    "tags": [
+      "data-annotation",
+      "AI",
+      "machine-learning",
+      "social-enterprise",
+      "training-data"
+    ]
+  },
+  {
+    "name": "Code Himalaya",
+    "slug": "code-himalaya",
+    "website": "https://codehimalaya.com",
+    "description": "IT outsourcing company based in Kathmandu delivering custom software development services to international clients.",
+    "categories": [
+      "outsourcing"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "software",
+      "custom-development"
+    ]
+  },
+  {
+    "name": "Codekavya Technologies",
+    "slug": "codekavya-technologies",
+    "website": "https://codekavya.com.np",
+    "description": "Pokhara-based software company specializing in custom application development and software solutions for local and international clients.",
+    "categories": [
+      "web-development",
+      "mobile-development"
+    ],
+    "headquarters": "Pokhara, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "software",
+      "pokhara",
+      "custom-development"
+    ]
+  },
+  {
+    "name": "Cotiviti Nepal",
+    "slug": "cotiviti-nepal",
+    "website": "https://www.cotiviti.com",
+    "description": "Nepal engineering center of Cotiviti (US), a leading healthcare data analytics company. The Kathmandu office focuses on payment accuracy, risk adjustment, and quality measurement software.",
+    "categories": [
+      "healthtech",
+      "data-science"
+    ],
+    "headquarters": "South Jordan, Utah, USA",
+    "nepal_office": "Kathmandu, Nepal",
+    "nepali_founder": false,
+    "company_type": "international",
+    "founded": 2016,
+    "employees_nepal": "500+",
+    "linkedin": "https://www.linkedin.com/company/cotiviti",
+    "github": null,
+    "careers": "https://www.cotiviti.com/careers",
+    "verified": true,
+    "tags": [
+      "healthcare-analytics",
+      "US-company",
+      "GCC",
+      "engineering-center"
+    ]
+  },
+  {
+    "name": "Crimson Tech",
+    "slug": "crimson-tech",
+    "website": "https://crimsontech.com",
+    "description": "Engineering solutions company specializing in computer vision, AI/ML, IoT, and industrial automation for diverse industries across Nepal and internationally.",
+    "categories": [
+      "artificial-intelligence",
+      "machine-learning",
+      "iot-embedded"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "computer-vision",
+      "AI",
+      "IoT",
+      "industrial-automation"
+    ]
+  },
+  {
+    "name": "CryptoGen Nepal",
+    "slug": "cryptogen-nepal",
+    "website": "https://cryptogennepal.com",
+    "description": "Top-250 MSSP globally (ranked #163) providing VAPT, SOC operations, IS audits, and ISO 27001 consulting. Founded 2019 in Kathmandu, recognized internationally for managed security services.",
+    "categories": [
+      "cybersecurity"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2019,
+    "employees_nepal": "10-50",
+    "linkedin": "https://www.linkedin.com/company/cryptogen-nepal",
+    "github": null,
+    "careers": "https://cryptogennepal.com/careers",
+    "verified": true,
+    "tags": [
+      "VAPT",
+      "SOC",
+      "IS-audit",
+      "ISO-27001",
+      "MSSP",
+      "penetration-testing"
+    ]
+  },
+  {
+    "name": "Cubit",
+    "slug": "cubit",
+    "website": "https://cubit.com.np",
+    "description": "AI and machine learning company focused on advancing AI potential for businesses and organizations operating in Nepal and the broader South Asia region.",
+    "categories": [
+      "artificial-intelligence",
+      "machine-learning"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "AI",
+      "machine-learning"
+    ]
+  },
+  {
+    "name": "Cynical Technology",
+    "slug": "cynical-technology",
+    "website": "https://cynicaltechnology.com",
+    "description": "Cybersecurity firm providing web and mobile application security testing, network vulnerability assessments, incident response, and security training from Kathmandu.",
+    "categories": [
+      "cybersecurity"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "security",
+      "VAPT",
+      "penetration-testing",
+      "incident-response"
+    ]
+  },
+  {
+    "name": "Daraz Nepal",
+    "slug": "daraz-nepal",
+    "website": "https://www.daraz.com.np",
+    "description": "Nepal's largest online shopping marketplace, acquired by Alibaba Group in 2018. Offers a wide range of products with cash-on-delivery and logistics services across Nepal.",
+    "categories": [
+      "ecommerce",
+      "logistics-mobility"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": false,
+    "company_type": "international",
+    "founded": 2012,
+    "employees_nepal": "200+",
+    "linkedin": "https://www.linkedin.com/company/daraz",
+    "github": null,
+    "careers": "https://careers.daraz.com",
+    "verified": true,
+    "tags": [
+      "ecommerce",
+      "marketplace",
+      "alibaba",
+      "online-shopping"
+    ]
+  },
+  {
+    "name": "Deerwalk",
+    "slug": "deerwalk",
+    "website": "https://www.deerwalk.com",
+    "description": "Healthcare data analytics company (now part of Cedar Gate Technologies) with a major engineering campus in Kathmandu. Specializes in population health management and clinical analytics.",
+    "categories": [
+      "healthtech",
+      "data-science"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "enterprise",
+    "founded": 2007,
+    "employees_global": "325+",
+    "employees_nepal": "250+",
+    "linkedin": "https://www.linkedin.com/company/deerwalk-inc-",
+    "github": "https://github.com/deerwalk",
+    "careers": "https://www.deerwalk.com/careers",
+    "verified": true,
+    "tags": [
+      "healthcare-analytics",
+      "population-health",
+      "clinical-data",
+      "cedar-gate"
+    ]
+  },
+  {
+    "name": "Delta Sales App",
+    "slug": "delta-sales-app",
+    "website": "https://deltasalesapp.com",
+    "description": "SaaS platform for field sales management and employee tracking, offering sales automation, GPS tracking, and order management for FMCG and distribution companies.",
+    "categories": [
+      "saas-product",
+      "enterprise-software"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": "https://www.linkedin.com/company/delta-sales-app",
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "SaaS",
+      "field-sales",
+      "GPS",
+      "FMCG",
+      "sales-automation"
+    ]
+  },
+  {
+    "name": "Digital Pathshala",
+    "slug": "digital-pathshala",
+    "website": "https://digitalpathshalanepal.com",
+    "description": "Nepal's largest EdTech platform serving 10,000+ students with a comprehensive LMS (DP-LMS) and digital education solutions for schools and individual learners.",
+    "categories": [
+      "edtech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "LMS",
+      "edtech",
+      "e-learning",
+      "school"
+    ]
+  },
+  {
+    "name": "Dignep",
+    "slug": "dignep",
+    "website": "https://dignep.com",
+    "description": "ISO/IEC 20000-1:2018 certified IT outsourcing and AI development partner in Nepal with 100+ successful projects, offering dedicated teams and managed IT services.",
+    "categories": [
+      "outsourcing",
+      "artificial-intelligence"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": "50-200",
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "AI",
+      "ISO-certified",
+      "dedicated-teams"
+    ]
+  },
+  {
+    "name": "DLytica Inc.",
+    "slug": "dlytica",
+    "website": "https://dlytica.com",
+    "description": "AI-powered big data platform (DataNature) providing customer segmentation, AI-360 analytics, and personalized marketing intelligence for enterprises.",
+    "categories": [
+      "artificial-intelligence",
+      "data-science"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "big-data",
+      "AI",
+      "customer-analytics",
+      "personalization"
+    ]
+  },
+  {
+    "name": "Docsumo",
+    "slug": "docsumo",
+    "website": "https://docsumo.com",
+    "description": "AI-powered intelligent document processing platform that converts unstructured documents (invoices, KYC forms) into actionable structured data. Backed by Barclays, Techstars, and Sequoia.",
+    "categories": [
+      "artificial-intelligence",
+      "saas-product"
+    ],
+    "headquarters": "San Francisco, USA",
+    "nepal_office": "Kathmandu, Nepal",
+    "nepali_founder": false,
+    "company_type": "startup",
+    "founded": 2019,
+    "employees_nepal": "20-50",
+    "linkedin": "https://www.linkedin.com/company/docsumo",
+    "github": "https://github.com/docsumo",
+    "careers": "https://docsumo.com/careers",
+    "verified": true,
+    "tags": [
+      "document-AI",
+      "OCR",
+      "IDP",
+      "SaaS",
+      "Sequoia-backed"
+    ]
+  },
+  {
+    "name": "Duplex Tech",
+    "slug": "duplex-tech",
+    "website": "https://duplextech.com",
+    "description": "IT solutions company based in Biratnagar, Nepal providing software development and technology services to businesses in Province 1 and beyond.",
+    "categories": [
+      "web-development",
+      "enterprise-software"
+    ],
+    "headquarters": "Biratnagar, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "biratnagar",
+      "IT-solutions",
+      "software"
+    ]
+  },
+  {
+    "name": "E-Booking Nepal",
+    "slug": "e-booking-nepal",
+    "website": "https://ebookingnepal.com",
+    "description": "Digital tourism platform merging culture, nature, and adventure travel with centralized booking for accommodations, transport, and activities across Nepal.",
+    "categories": [
+      "travel-tourism"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "tourism",
+      "travel-tech",
+      "booking",
+      "hospitality"
+    ]
+  },
+  {
+    "name": "e-Zone International",
+    "slug": "e-zone-international",
+    "website": "https://ezone.com.np",
+    "description": "Cloud-based ERP software provider for educational institution management, offering integrated LMS, student information systems, and administrative tools.",
+    "categories": [
+      "edtech",
+      "enterprise-software"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "ERP",
+      "LMS",
+      "education-management",
+      "cloud"
+    ]
+  },
+  {
+    "name": "EB Pearls",
+    "slug": "eb-pearls",
+    "website": "https://ebpearls.com.au",
+    "description": "Australian digital agency with a development center in Nepal providing web, mobile, and digital transformation services.",
+    "categories": [
+      "outsourcing",
+      "digital-agencies"
+    ],
+    "headquarters": "Sydney / Kathmandu",
+    "nepal_office": true,
+    "nepali_founder": false,
+    "company_type": "international",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "web",
+      "mobile",
+      "australia"
+    ]
+  },
+  {
+    "name": "Ekbana Solutions",
+    "slug": "ekbana-solutions",
+    "website": "https://ekbana.com",
+    "description": "Full-service offshore software development partner with expertise in enterprise platforms, supply chain management, e-commerce, AI/ML, and business intelligence serving Japan, USA, and Europe.",
+    "categories": [
+      "outsourcing",
+      "artificial-intelligence",
+      "enterprise-software"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": 2011,
+    "employees_nepal": "100-300",
+    "linkedin": "https://www.linkedin.com/company/ekbana-solutions",
+    "github": "https://github.com/ekbana",
+    "careers": "https://ekbana.com/careers",
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "ERP",
+      "e-commerce",
+      "AI",
+      "Japan",
+      "supply-chain"
+    ]
+  },
+  {
+    "name": "EkGhanti",
+    "slug": "ekghanti",
+    "website": "https://ekghanti.com",
+    "description": "SaaS and entertainment platform based in Nepal delivering digital content and subscription services.",
+    "categories": [
+      "saas"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "saas",
+      "entertainment",
+      "music"
+    ]
+  },
+  {
+    "name": "Eminence Ways",
+    "slug": "eminence-ways",
+    "website": "https://eminenceways.com",
+    "description": "Cybersecurity firm established in 2013, providing security audits, IS assessments, and training. Has secured 40+ government projects and is recognized by Nepal's cybersecurity community.",
+    "categories": [
+      "cybersecurity"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2013,
+    "employees_nepal": "10-50",
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "cybersecurity",
+      "IS-audit",
+      "government",
+      "training"
+    ]
+  },
+  {
+    "name": "eSatya",
+    "slug": "esatya",
+    "website": "https://esatya.io",
+    "description": "Blockchain solutions provider building decentralized applications for supply chain transparency, financial inclusion, identity verification, healthcare, education, and governance in Nepal.",
+    "categories": [
+      "blockchain-web3"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": "https://www.linkedin.com/company/esatya",
+    "github": "https://github.com/esatya",
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "blockchain",
+      "supply-chain",
+      "identity",
+      "DApp",
+      "governance"
+    ]
+  },
+  {
+    "name": "eSewa",
+    "slug": "esewa",
+    "website": "https://esewa.com.np",
+    "description": "South Asia's first digital wallet and Nepal's most widely used payment platform, licensed by Nepal Rastra Bank since 2009. Processes payments for utilities, airlines, government services, and online shopping.",
+    "categories": [
+      "fintech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "enterprise",
+    "founded": 2009,
+    "employees_nepal": "200+",
+    "linkedin": "https://www.linkedin.com/company/esewa",
+    "github": null,
+    "careers": "https://esewa.com.np/common/careers",
+    "verified": true,
+    "tags": [
+      "digital-wallet",
+      "payments",
+      "PSP",
+      "NRB-licensed",
+      "fintech",
+      "pioneer"
+    ]
+  },
+  {
+    "name": "ExtensoData",
+    "slug": "extensodata",
+    "website": "https://extensodata.com",
+    "description": "Data science and AI company based in Kathmandu offering analytics, machine learning, and data engineering solutions.",
+    "categories": [
+      "data-science",
+      "artificial-intelligence"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "data-science",
+      "ai",
+      "analytics"
+    ]
+  },
+  {
+    "name": "F1Soft International",
+    "slug": "f1soft-international",
+    "website": "https://f1soft.com",
+    "description": "Nepal's leading FinTech company with 20+ years of experience, enabling digital financial services for banks, cooperatives, and payment providers. Parent company of eSewa and Fonepay.",
+    "categories": [
+      "fintech",
+      "enterprise-software"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "enterprise",
+    "founded": 2004,
+    "employees_nepal": "500+",
+    "linkedin": "https://www.linkedin.com/company/f1soft-international",
+    "github": null,
+    "careers": "https://f1soft.com/careers",
+    "verified": true,
+    "tags": [
+      "fintech",
+      "digital-banking",
+      "mobile-banking",
+      "esewa",
+      "fonepay",
+      "payment-infrastructure"
+    ]
+  },
+  {
+    "name": "FinServe",
+    "slug": "finserve",
+    "website": "https://finservenepal.com",
+    "description": "FinTech company based in Kathmandu providing digital financial services and payment solutions.",
+    "categories": [
+      "fintech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "fintech",
+      "payments",
+      "financial-services"
+    ]
+  },
+  {
+    "name": "Fonepay",
+    "slug": "fonepay",
+    "website": "https://fonepay.com",
+    "description": "National payment network and interoperable QR payment platform operated by F1Soft International, connecting banks, financial institutions, and merchants across Nepal.",
+    "categories": [
+      "fintech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "enterprise",
+    "founded": 2015,
+    "employees_nepal": null,
+    "linkedin": "https://www.linkedin.com/company/fonepay",
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "payments",
+      "QR-payment",
+      "interoperable",
+      "national-payment-network",
+      "NRB"
+    ]
+  },
+  {
+    "name": "Foodmandu",
+    "slug": "foodmandu",
+    "website": "https://foodmandu.com",
+    "description": "Nepal's leading online food ordering and delivery platform connecting restaurants with customers across Kathmandu, Pokhara, and Chitwan. Series B funded.",
+    "categories": [
+      "ecommerce",
+      "logistics-mobility"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2010,
+    "employees_nepal": "200+",
+    "linkedin": "https://www.linkedin.com/company/foodmandu",
+    "github": null,
+    "careers": "https://foodmandu.com/jobs",
+    "verified": true,
+    "tags": [
+      "food-delivery",
+      "restaurant-tech",
+      "e-commerce",
+      "Series-B"
+    ]
+  },
+  {
+    "name": "FreshKtm",
+    "slug": "freshktm",
+    "website": "https://freshktm.com",
+    "description": "B2B fresh produce supply chain platform connecting farms to businesses in Kathmandu, emphasizing local and safe agriculture by digitizing supply chain operations.",
+    "categories": [
+      "agritech",
+      "ecommerce"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "agritech",
+      "supply-chain",
+      "fresh-produce",
+      "B2B",
+      "farm-to-market"
+    ]
+  },
+  {
+    "name": "Frost Digital Ventures",
+    "slug": "frost-digital-ventures",
+    "website": "https://frostdigital.com.np",
+    "description": "Digital agency and venture studio based in Kathmandu building digital products and brands.",
+    "categories": [
+      "digital-agencies"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "digital-agency",
+      "branding",
+      "product"
+    ]
+  },
+  {
+    "name": "Fusemachines",
+    "slug": "fusemachines",
+    "website": "https://fusemachines.com",
+    "description": "AI talent and enterprise AI platform company with operations across 12 countries. Founded by Sameer Maskey (Columbia PhD), it runs AI Fellowship programs and delivers AI engineering services.",
+    "categories": [
+      "artificial-intelligence",
+      "machine-learning",
+      "edtech"
+    ],
+    "headquarters": "New York, USA",
+    "nepal_office": "Kathmandu, Nepal",
+    "nepali_founder": true,
+    "founder_names": [
+      "Sameer Maskey"
+    ],
+    "company_type": "enterprise",
+    "founded": 2013,
+    "employees_global": "400+",
+    "employees_nepal": "260+",
+    "linkedin": "https://www.linkedin.com/company/fusemachines",
+    "github": "https://github.com/fusemachines",
+    "careers": "https://fusemachines.com/careers",
+    "verified": true,
+    "tags": [
+      "AI",
+      "machine-learning",
+      "NLP",
+      "computer-vision",
+      "AI-fellowship",
+      "enterprise-AI"
+    ]
+  },
+  {
+    "name": "Genese",
+    "slug": "genese",
+    "website": "https://genesesolution.com",
+    "description": "Cloud and DevOps company based in Kathmandu and an AWS Advanced Consulting Partner delivering cloud migration and managed services.",
+    "categories": [
+      "cloud-devops"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "cloud",
+      "aws",
+      "devops",
+      "managed-services"
+    ]
+  },
+  {
+    "name": "Global IOT Nepal",
+    "slug": "global-iot-nepal",
+    "website": "https://globaliotnepal.com.np",
+    "description": "IoT, drone technology, data science, and AI training and services company, building connected solutions for smart infrastructure and precision applications in Nepal.",
+    "categories": [
+      "iot-embedded",
+      "artificial-intelligence"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "IoT",
+      "drones",
+      "data-science",
+      "AI",
+      "smart-infrastructure"
+    ]
+  },
+  {
+    "name": "Green Tick Nepal",
+    "slug": "green-tick-nepal",
+    "website": "https://gkavach.com",
+    "description": "Nepal's first next-generation SIEM (GKavach) provider, ISO 9001 and ISO 27001 certified, with 14+ years in managed security services. Leading cybersecurity company in Nepal.",
+    "categories": [
+      "cybersecurity"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "enterprise",
+    "founded": 2010,
+    "employees_nepal": "50-100",
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "SIEM",
+      "managed-security",
+      "ISO-27001",
+      "cybersecurity",
+      "SOC"
+    ]
+  },
+  {
+    "name": "Grow by Data",
+    "slug": "grow-by-data",
+    "website": "https://growbydata.com",
+    "description": "Data science and AI company based in Kathmandu helping businesses leverage data analytics and machine learning.",
+    "categories": [
+      "data-science",
+      "artificial-intelligence"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "data-science",
+      "ai",
+      "analytics",
+      "ml"
+    ]
+  },
+  {
+    "name": "GuardSix",
+    "slug": "guardsix",
+    "website": "https://guardsix.com",
+    "description": "Cybersecurity company based in Kathmandu providing security assessments, threat intelligence, and managed security services.",
+    "categories": [
+      "cybersecurity"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "cybersecurity",
+      "security",
+      "threat-intelligence"
+    ]
+  },
+  {
+    "name": "Gyapu",
+    "slug": "gyapu",
+    "website": "https://gyapunepal.com",
+    "description": "Growing online shopping platform with a zero-commission model designed to support local Nepali businesses and artisans, offering products across all major categories.",
+    "categories": [
+      "ecommerce"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "ecommerce",
+      "local-business",
+      "marketplace",
+      "zero-commission"
+    ]
+  },
+  {
+    "name": "Hajir HRMS",
+    "slug": "hajir-hrms",
+    "website": "https://hajirhr.com",
+    "description": "Modern HRMS platform automating attendance, leave, payroll, project management, and performance management for businesses of all sizes in Nepal.",
+    "categories": [
+      "hrtech",
+      "saas-product"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "HRMS",
+      "payroll",
+      "attendance",
+      "SaaS",
+      "HR-automation"
+    ]
+  },
+  {
+    "name": "Hamro Doctor",
+    "slug": "hamro-doctor",
+    "website": "https://hamrodoc.com.np",
+    "description": "Virtual healthcare platform enabling online consultation with doctors, second medical opinions, blood donor connections, health packages, and ambulance services across Nepal.",
+    "categories": [
+      "healthtech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "telemedicine",
+      "virtual-care",
+      "healthtech",
+      "teleconsultation"
+    ]
+  },
+  {
+    "name": "Happy Minds",
+    "slug": "happy-minds",
+    "website": "https://happyminds.com.np",
+    "description": "Online mental health platform offering counseling, psychotherapy teleconsultation, and stress and anxiety management workshops connecting patients with licensed mental health professionals.",
+    "categories": [
+      "healthtech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "mental-health",
+      "therapy",
+      "counseling",
+      "teleconsultation",
+      "wellness"
+    ]
+  },
+  {
+    "name": "Home Automation Nepal",
+    "slug": "home-automation-nepal",
+    "website": "https://homeautomationnepal.com",
+    "description": "Smart home and office automation solutions provider integrating IoT devices, lighting control, security systems, and energy management for residential and commercial clients.",
+    "categories": [
+      "iot-embedded"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "smart-home",
+      "IoT",
+      "automation",
+      "smart-office"
+    ]
+  },
+  {
+    "name": "IME Digital",
+    "slug": "ime-digital",
+    "website": "https://imepay.com.np",
+    "description": "IME Group's digital subsidiary providing IME Pay digital wallet, remittance solutions, mobile banking platforms, and financial software development for banks and cooperatives.",
+    "categories": [
+      "fintech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": false,
+    "company_type": "enterprise",
+    "founded": 2017,
+    "employees_nepal": "200+",
+    "linkedin": "https://www.linkedin.com/company/imedigitalnepal",
+    "github": null,
+    "careers": "https://imepay.com.np/careers",
+    "verified": true,
+    "tags": [
+      "digital-wallet",
+      "remittance",
+      "mobile-banking",
+      "IME-Pay",
+      "NRB-licensed"
+    ]
+  },
+  {
+    "name": "Infinite IT Solutions",
+    "slug": "infinite-it-solutions",
+    "website": "https://infiniteitsolutionsnepal.com",
+    "description": "Professional software and website development company based in Biratnagar, Nepal, serving businesses in eastern Nepal and internationally.",
+    "categories": [
+      "web-development"
+    ],
+    "headquarters": "Biratnagar, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "biratnagar",
+      "web-development",
+      "software"
+    ]
+  },
+  {
+    "name": "InfoDevelopers",
+    "slug": "infodevelopers",
+    "website": "https://infodevelopers.com.np",
+    "description": "Enterprise software and IT outsourcing company based in Kathmandu delivering ERP, banking, and custom enterprise solutions.",
+    "categories": [
+      "enterprise-software",
+      "outsourcing"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "enterprise",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "enterprise",
+      "erp",
+      "banking",
+      "outsourcing"
+    ]
+  },
+  {
+    "name": "Inspiring Lab",
+    "slug": "inspiring-lab",
+    "website": "https://inspiringlab.com.np",
+    "description": "AI research and development company providing offshore AI services, machine learning solutions, and data science consulting from Kathmandu.",
+    "categories": [
+      "artificial-intelligence",
+      "machine-learning"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "AI",
+      "machine-learning",
+      "offshore",
+      "research"
+    ]
+  },
+  {
+    "name": "Insurtech Nepal",
+    "slug": "insurtech-nepal",
+    "website": "https://insurtechnepal.org",
+    "description": "AI-powered insurance technology solutions provider offering automated underwriting, claims processing, broker software, and digital insurance distribution for Nepal's insurance sector.",
+    "categories": [
+      "fintech",
+      "insurance-tech",
+      "artificial-intelligence"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "insurtech",
+      "AI",
+      "underwriting",
+      "claims-automation",
+      "insurance"
+    ]
+  },
+  {
+    "name": "Intuji",
+    "slug": "intuji",
+    "website": "https://intuji.com",
+    "description": "Australian digital agency and IT outsourcing firm with a strong Nepali engineering team, delivering web, mobile, and cloud solutions.",
+    "categories": [
+      "outsourcing",
+      "digital-agencies"
+    ],
+    "headquarters": "Sydney / Kathmandu",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "international",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "digital-agency",
+      "web",
+      "mobile",
+      "australia"
+    ]
+  },
+  {
+    "name": "IT Service Nepal",
+    "slug": "it-service-nepal",
+    "website": "https://itservicenepal.com",
+    "description": "Website design and IT services provider operating since 2018 in Biratnagar, Nepal, offering web development, digital marketing, and technical support.",
+    "categories": [
+      "web-development",
+      "digital-agency"
+    ],
+    "headquarters": "Biratnagar, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2018,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "biratnagar",
+      "web-development",
+      "digital-marketing"
+    ]
+  },
+  {
+    "name": "Khalti",
+    "slug": "khalti",
+    "website": "https://khalti.com",
+    "description": "Leading digital payment service provider in Nepal managing approximately $1 billion in annual transactions. Offers mobile payments, bill payments, fund transfers, and online shopping services.",
+    "categories": [
+      "fintech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2017,
+    "employees_nepal": "100+",
+    "linkedin": "https://www.linkedin.com/company/khalti",
+    "github": null,
+    "careers": "https://khalti.com/careers",
+    "verified": true,
+    "tags": [
+      "digital-wallet",
+      "payments",
+      "PSP",
+      "NRB-licensed",
+      "mobile-payment"
+    ]
+  },
+  {
+    "name": "Labrys",
+    "slug": "labrys",
+    "website": "https://labrys.io",
+    "description": "Blockchain development company specializing in smart contract development, DeFi protocols, NFT platforms, and cryptocurrency solutions for global clients.",
+    "categories": [
+      "blockchain-web3"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "blockchain",
+      "smart-contracts",
+      "DeFi",
+      "NFT",
+      "Web3"
+    ]
+  },
+  {
+    "name": "Lamina Labs",
+    "slug": "lamina-labs",
+    "website": "https://laminalabs.com",
+    "description": "First all-Nepali Y Combinator startup generating educational whiteboard-style videos in 80+ languages using AI. Founded by Sudip Rokaya and Kartikesh Mishra (MIT alumni). Raised $3.5M+.",
+    "categories": [
+      "artificial-intelligence",
+      "edtech",
+      "generative-ai"
+    ],
+    "headquarters": "San Francisco, USA",
+    "nepal_office": false,
+    "nepali_founder": true,
+    "founder_names": [
+      "Sudip Rokaya",
+      "Kartikesh Mishra"
+    ],
+    "company_type": "startup",
+    "founded": 2023,
+    "employees_global": "5-10",
+    "linkedin": "https://www.linkedin.com/company/lamina-labs",
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "AI",
+      "EdTech",
+      "generative-AI",
+      "YC",
+      "video-generation",
+      "education"
+    ]
+  },
+  {
+    "name": "Leapfrog Technology",
+    "slug": "leapfrog-technology",
+    "website": "https://www.lftechnology.com",
+    "description": "Leading Nepal-founded software engineering and AI company with offices in Kathmandu and the USA, specializing in HealthTech, FinTech, AI/ML, and data engineering for global clients.",
+    "categories": [
+      "outsourcing",
+      "artificial-intelligence",
+      "healthtech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "enterprise",
+    "founded": 2010,
+    "employees_global": "500+",
+    "employees_nepal": "400+",
+    "linkedin": "https://www.linkedin.com/company/leapfrog-technology",
+    "github": "https://github.com/leapfrogtechnology",
+    "careers": "https://www.lftechnology.com/careers",
+    "verified": true,
+    "tags": [
+      "software-engineering",
+      "AI",
+      "healthtech",
+      "fintech",
+      "data-engineering",
+      "outsourcing"
+    ]
+  },
+  {
+    "name": "LIS Nepal",
+    "slug": "lis-nepal",
+    "website": "https://lisnepal.com.np",
+    "description": "Business intelligence and data analytics company established in 2014, specializing in retail industry BI, data warehousing, and advanced analytics solutions.",
+    "categories": [
+      "data-science"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2014,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "BI",
+      "data-warehousing",
+      "analytics",
+      "retail",
+      "business-intelligence"
+    ]
+  },
+  {
+    "name": "LogicaBeans",
+    "slug": "logicabeans",
+    "website": "https://logicabeans.com",
+    "description": "IT outsourcing and staff augmentation company with 16+ years of expertise in custom software development, MVP creation, and agile product development for global clients.",
+    "categories": [
+      "outsourcing",
+      "web-development"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": 2008,
+    "employees_nepal": "50-150",
+    "linkedin": "https://www.linkedin.com/company/logicabeans",
+    "github": null,
+    "careers": "https://logicabeans.com/careers",
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "staff-augmentation",
+      "MVP",
+      "agile"
+    ]
+  },
+  {
+    "name": "LogPoint",
+    "slug": "logpoint",
+    "website": "https://logpoint.com",
+    "description": "Cybersecurity company specializing in SIEM and security analytics with an engineering hub in Kathmandu.",
+    "categories": [
+      "cybersecurity"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "international",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "cybersecurity",
+      "siem",
+      "security-analytics"
+    ]
+  },
+  {
+    "name": "Maitri Service Health",
+    "slug": "maitri-service-health",
+    "website": "https://maitriservicehealth.com",
+    "description": "US healthcare technology company with Nepal operations, delivering health IT solutions and services for the American healthcare market.",
+    "categories": [
+      "healthtech"
+    ],
+    "headquarters": "USA / Kathmandu",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "international",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "healthtech",
+      "us-healthcare",
+      "health-it"
+    ]
+  },
+  {
+    "name": "Mavorion Systems",
+    "slug": "mavorion-systems",
+    "website": "https://mavorion.com",
+    "description": "IT services and cloud solutions company established in 2016, with approximately 30 professionals providing cloud architecture, expert IT consulting, and managed services.",
+    "categories": [
+      "cloud-devops",
+      "consulting"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2016,
+    "employees_nepal": "20-50",
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "cloud",
+      "IT-services",
+      "consulting",
+      "managed-services"
+    ]
+  },
+  {
+    "name": "Mentee",
+    "slug": "mentee",
+    "website": "https://menteeapp.com",
+    "description": "EdTech platform offering curriculum-based subjects, professional development courses, and test preparation using Learning Glass Technology for immersive digital learning experiences.",
+    "categories": [
+      "edtech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "edtech",
+      "e-learning",
+      "test-prep",
+      "professional-development"
+    ]
+  },
+  {
+    "name": "Mero Hospital",
+    "slug": "mero-hospital",
+    "website": "https://merohospital.com",
+    "description": "Online hospital platform connecting patients with healthcare providers for digital consultations, appointment booking, and healthcare information services across Nepal.",
+    "categories": [
+      "healthtech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "healthtech",
+      "telemedicine",
+      "hospital",
+      "teleconsultation"
+    ]
+  },
+  {
+    "name": "Mero School",
+    "slug": "mero-school",
+    "website": "https://meroschool.com",
+    "description": "Digital school platform offering online education for students from grades 1\u201312, providing video lessons, exercises, and academic resources aligned with Nepal's curriculum.",
+    "categories": [
+      "edtech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "edtech",
+      "K-12",
+      "digital-school",
+      "e-learning"
+    ]
+  },
+  {
+    "name": "Mero Sikcha",
+    "slug": "mero-sikcha",
+    "website": "https://merosikcha.com",
+    "description": "Leading e-learning platform serving 80,000+ students with 500+ partner schools and 30 million interactive learning materials for Nepal's education system.",
+    "categories": [
+      "edtech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "edtech",
+      "LMS",
+      "e-learning",
+      "schools",
+      "interactive-learning"
+    ]
+  },
+  {
+    "name": "MeroShopping",
+    "slug": "mero-shopping",
+    "website": "https://meroshopping.com",
+    "description": "Trusted online shopping platform in Nepal established since 2013, known for reliable service, genuine products, and free home delivery to customers across the country.",
+    "categories": [
+      "ecommerce"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2013,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "ecommerce",
+      "online-shopping",
+      "marketplace"
+    ]
+  },
+  {
+    "name": "Moonlit Solutions",
+    "slug": "moonlit-solutions",
+    "website": "https://moonlit.solutions",
+    "description": "Data science and business intelligence company helping organizations accelerate decision-making through data-driven strategies, analytics dashboards, and ML model deployment.",
+    "categories": [
+      "data-science"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "data-science",
+      "BI",
+      "analytics",
+      "machine-learning"
+    ]
+  },
+  {
+    "name": "MusicGPT",
+    "slug": "musicgpt",
+    "website": "https://musicgpt.com",
+    "description": "AI-powered music generation startup from Nepal building tools for creating and composing music using generative AI.",
+    "categories": [
+      "artificial-intelligence"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "ai",
+      "music",
+      "generative-ai"
+    ]
+  },
+  {
+    "name": "Neema Academy",
+    "slug": "neema-academy",
+    "website": "https://neemaacademy.com",
+    "description": "Digital learning platform with a unique LMS creating innovative and interactive learning solutions for schools, colleges, and individual learners across Nepal.",
+    "categories": [
+      "edtech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "edtech",
+      "LMS",
+      "interactive-learning",
+      "digital-education"
+    ]
+  },
+  {
+    "name": "Nepal Digital Systems",
+    "slug": "nepal-digital-systems",
+    "website": "https://nepaldigs.com",
+    "description": "Hardware design, embedded software engineering, and IoT solutions company building connected devices and industrial automation systems from Kathmandu.",
+    "categories": [
+      "iot-embedded"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "IoT",
+      "embedded-systems",
+      "hardware",
+      "automation"
+    ]
+  },
+  {
+    "name": "Nepal Realistic Solutions",
+    "slug": "nrs-nepal",
+    "website": "https://nrsnepal.com",
+    "description": "IT consulting and technical services company providing software development, system integration, and technology consulting to businesses across Nepal.",
+    "categories": [
+      "consulting",
+      "web-development"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "consulting",
+      "IT-services",
+      "software-development"
+    ]
+  },
+  {
+    "name": "Nexalaris Tech",
+    "slug": "nexalaris-tech",
+    "website": "https://nexalaris.com",
+    "description": "AI-first technology company providing cloud solutions, web and mobile applications, and cybersecurity services with a focus on modern technology stacks.",
+    "categories": [
+      "cloud-devops",
+      "artificial-intelligence",
+      "web-development"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "AI",
+      "cloud",
+      "web",
+      "mobile",
+      "cybersecurity"
+    ]
+  },
+  {
+    "name": "Nimble HRMS",
+    "slug": "nimble-hrms",
+    "website": "https://nimble.com.np",
+    "description": "Nepal's best-selling HRMS since 2010, managing 300,000+ employees across government agencies, banks, and hospitals with payroll, attendance, and performance management modules.",
+    "categories": [
+      "hrtech",
+      "saas-product",
+      "enterprise-software"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "enterprise",
+    "founded": 2010,
+    "employees_nepal": "50-100",
+    "linkedin": "https://www.linkedin.com/company/nimble-infosys",
+    "github": null,
+    "careers": "https://nimble.com.np/careers",
+    "verified": true,
+    "tags": [
+      "HRMS",
+      "payroll",
+      "government",
+      "banking",
+      "attendance",
+      "best-seller"
+    ]
+  },
+  {
+    "name": "Niural AI",
+    "slug": "niural-ai",
+    "website": "https://niural.com",
+    "description": "AI-powered global payroll and HR platform founded by Nepali entrepreneurs, with engineering operations in Kathmandu.",
+    "categories": [
+      "artificial-intelligence",
+      "hrtech"
+    ],
+    "headquarters": "USA / Kathmandu",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "international",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "ai",
+      "hrtech",
+      "payroll",
+      "global-hr"
+    ]
+  },
+  {
+    "name": "Now CFO",
+    "slug": "now-cfo",
+    "website": "https://nowcfo.com.np",
+    "description": "FinTech and SaaS company based in Kathmandu offering financial management and CFO-as-a-service solutions.",
+    "categories": [
+      "fintech",
+      "saas"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "fintech",
+      "saas",
+      "financial-management"
+    ]
+  },
+  {
+    "name": "NumericalMind",
+    "slug": "numericalmind",
+    "website": "https://numericalmind.com",
+    "description": "Data science and AI company based in Kathmandu providing machine learning, statistical analysis, and predictive analytics services.",
+    "categories": [
+      "data-science",
+      "artificial-intelligence"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "data-science",
+      "ai",
+      "machine-learning",
+      "analytics"
+    ]
+  },
+  {
+    "name": "Outcode",
+    "slug": "outcode",
+    "website": "https://outcode.com.np",
+    "description": "IT outsourcing company based in Kathmandu delivering custom software development and digital solutions to global clients.",
+    "categories": [
+      "outsourcing"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "software",
+      "custom-development"
+    ]
+  },
+  {
+    "name": "Outside Design and Technology Studio",
+    "slug": "outside-design",
+    "website": "https://outsidedesign.com.np",
+    "description": "Design and technology studio based in Kathmandu specializing in UX/UI design, product development, and digital experiences.",
+    "categories": [
+      "digital-agencies"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "design",
+      "ux",
+      "ui",
+      "product-development"
+    ]
+  },
+  {
+    "name": "Paaila Technology",
+    "slug": "paaila-technology",
+    "website": "https://paailatechnology.com",
+    "description": "AI robotics company pioneering humanoid robots for healthcare, education, and customer service, with Nepali natural language capabilities. Known for creating Nepal's first social robot.",
+    "categories": [
+      "artificial-intelligence",
+      "iot-embedded"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2017,
+    "employees_nepal": "20-50",
+    "linkedin": "https://www.linkedin.com/company/paaila-technology",
+    "github": null,
+    "careers": "https://paailatechnology.com/careers",
+    "verified": true,
+    "tags": [
+      "robotics",
+      "humanoid-robot",
+      "AI",
+      "Nepali-NLP",
+      "healthcare-robots"
+    ]
+  },
+  {
+    "name": "Pagoda Labs",
+    "slug": "pagoda-labs",
+    "website": "https://pagodalabs.com",
+    "description": "Full-service digital agency and IT company with offices in Kathmandu and Biratnagar, offering digital marketing, web development, mobile app development, DevOps, and cloud adoption services.",
+    "categories": [
+      "digital-agency",
+      "cloud-devops"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": "20-50",
+    "linkedin": "https://www.linkedin.com/company/pagodalabs",
+    "github": null,
+    "careers": "https://pagodalabs.com/careers",
+    "verified": true,
+    "tags": [
+      "digital-marketing",
+      "web",
+      "mobile",
+      "DevOps",
+      "biratnagar"
+    ]
+  },
+  {
+    "name": "Pathao",
+    "slug": "pathao",
+    "website": "https://pathao.com",
+    "description": "Technology-driven mobility and logistics platform offering bike/car ride-sharing, food delivery, and parcel delivery with 200,000+ service providers across Nepal.",
+    "categories": [
+      "logistics-mobility",
+      "ecommerce"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2018,
+    "employees_nepal": "200+",
+    "linkedin": "https://www.linkedin.com/company/pathaoapp",
+    "github": null,
+    "careers": "https://pathao.com/careers",
+    "verified": true,
+    "tags": [
+      "ride-sharing",
+      "food-delivery",
+      "logistics",
+      "mobility",
+      "gig-economy"
+    ]
+  },
+  {
+    "name": "Plexler",
+    "slug": "plexler",
+    "website": "https://plexler.com",
+    "description": "AI-enhanced learning management system and EdTech platform designed for schools and enterprises to deliver personalized, engaging digital learning experiences.",
+    "categories": [
+      "edtech",
+      "artificial-intelligence"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "edtech",
+      "AI",
+      "LMS",
+      "personalized-learning"
+    ]
+  },
+  {
+    "name": "Programiz",
+    "slug": "programiz",
+    "website": "https://www.programiz.com",
+    "description": "Programming education platform with 1M+ monthly users offering tutorials for C, C++, Python, Java, JavaScript, R, and more. One of the most visited coding tutorial sites globally.",
+    "categories": [
+      "edtech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2013,
+    "employees_nepal": "20-50",
+    "linkedin": "https://www.linkedin.com/company/programiz",
+    "github": "https://github.com/programiz",
+    "careers": "https://www.programiz.com/about",
+    "verified": true,
+    "tags": [
+      "programming-education",
+      "tutorials",
+      "coding",
+      "Python",
+      "C",
+      "Java"
+    ]
+  },
+  {
+    "name": "Proshore",
+    "slug": "proshore",
+    "website": "https://proshore.eu",
+    "description": "European-headquartered software company with a Nepal development center, offering AI-augmented dedicated development teams and outsourcing solutions for European businesses.",
+    "categories": [
+      "outsourcing",
+      "artificial-intelligence"
+    ],
+    "headquarters": "Netherlands",
+    "nepal_office": "Kathmandu, Nepal",
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": "50-150",
+    "linkedin": "https://www.linkedin.com/company/proshore",
+    "github": "https://github.com/proshoreofficial",
+    "careers": "https://proshore.eu/careers",
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "Europe",
+      "dedicated-teams",
+      "AI-augmented",
+      "Netherlands"
+    ]
+  },
+  {
+    "name": "QRIS by Quinverse",
+    "slug": "qris-quinverse",
+    "website": "https://quinverse.com.np",
+    "description": "FinTech startup offering QR-based payment infrastructure and interoperable payment solutions for Nepal's digital economy.",
+    "categories": [
+      "fintech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "fintech",
+      "qr-payments",
+      "payments"
+    ]
+  },
+  {
+    "name": "Quantum Infosys",
+    "slug": "quantum-infosys",
+    "website": "https://quantuminfosys.com.np",
+    "description": "IT outsourcing company based in Kathmandu providing software development, IT consulting, and managed services.",
+    "categories": [
+      "outsourcing"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "software",
+      "it-consulting"
+    ]
+  },
+  {
+    "name": "Ramailo Technology",
+    "slug": "ramailo-technology",
+    "website": "https://ramailo.com.np",
+    "description": "SaaS and telecom company based in Kathmandu providing internet connectivity and networking solutions across Nepal.",
+    "categories": [
+      "saas",
+      "telecom"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "saas",
+      "telecom",
+      "networking",
+      "internet"
+    ]
+  },
+  {
+    "name": "RealHRsoft",
+    "slug": "realhrsoft",
+    "website": "https://realhrsoft.com",
+    "description": "Cloud HRMS platform streamlining core HR functions including payroll processing, employee onboarding, performance management, and leave management for Nepal-based organizations.",
+    "categories": [
+      "hrtech",
+      "saas-product"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "HRMS",
+      "cloud-HR",
+      "payroll",
+      "SaaS"
+    ]
+  },
+  {
+    "name": "Ribera Solutions",
+    "slug": "ribera-solutions",
+    "website": "https://ribera.com.np",
+    "description": "IoT specialist company developing connected device solutions and smart systems for industries, agriculture, and infrastructure in Nepal.",
+    "categories": [
+      "iot-embedded"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "IoT",
+      "connected-devices",
+      "smart-systems"
+    ]
+  },
+  {
+    "name": "RigoHR",
+    "slug": "rigohr",
+    "website": "https://rigohr.com",
+    "description": "Modern HR and payroll software covering the complete hire-to-retire employee lifecycle including recruitment, onboarding, attendance, payroll, and exit management.",
+    "categories": [
+      "hrtech",
+      "saas-product"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "HRMS",
+      "payroll",
+      "HR-software",
+      "hire-to-retire"
+    ]
+  },
+  {
+    "name": "Sastodeal",
+    "slug": "sastodeal",
+    "website": "https://www.sastodeal.com",
+    "description": "Major e-commerce platform established in 2011, acquired 70% stake by IME Group in 2024. One of Nepal's pioneering online marketplaces with partnerships with Flipkart and Myntra.",
+    "categories": [
+      "ecommerce"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "enterprise",
+    "founded": 2011,
+    "employees_nepal": "100+",
+    "linkedin": "https://www.linkedin.com/company/sastodeal",
+    "github": null,
+    "careers": "https://www.sastodeal.com/careers",
+    "verified": true,
+    "tags": [
+      "ecommerce",
+      "marketplace",
+      "online-shopping",
+      "IME-group"
+    ]
+  },
+  {
+    "name": "Smart Studio",
+    "slug": "smart-studio",
+    "website": "https://smartstudio.com.np",
+    "description": "Digital agency based in Kathmandu offering web design, branding, and digital marketing solutions.",
+    "categories": [
+      "digital-agencies"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "digital-agency",
+      "web-design",
+      "branding"
+    ]
+  },
+  {
+    "name": "SoftNEP",
+    "slug": "softnep",
+    "website": "https://softnep.com",
+    "description": "Software development and outsourcing company with 100+ professionals and 1,000+ completed projects, delivering web, mobile, and enterprise software solutions from Kathmandu.",
+    "categories": [
+      "outsourcing",
+      "web-development",
+      "mobile-development"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": "100-200",
+    "linkedin": null,
+    "github": null,
+    "careers": "https://softnep.com/careers",
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "web",
+      "mobile",
+      "enterprise-software"
+    ]
+  },
+  {
+    "name": "Sparrow SMS",
+    "slug": "sparrow-sms",
+    "website": "https://sparrowsms.com",
+    "description": "Nepal's leading bulk SMS service founded in 2010, processing 350 million SMS annually for 7,000+ enterprise clients. Offers SMS API, WhatsApp Business API, and Viber messaging integrations.",
+    "categories": [
+      "saas-product",
+      "enterprise-software"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "enterprise",
+    "founded": 2010,
+    "employees_nepal": "50-100",
+    "linkedin": "https://www.linkedin.com/company/sparrowsms",
+    "github": null,
+    "careers": "https://sparrowsms.com/careers",
+    "verified": true,
+    "tags": [
+      "SMS",
+      "bulk-messaging",
+      "API",
+      "WhatsApp-Business",
+      "enterprise"
+    ]
+  },
+  {
+    "name": "SunFarmer",
+    "slug": "sunfarmer",
+    "website": "https://sunfarmer.org",
+    "description": "Y Combinator-backed nonprofit installing solar panels at schools, hospitals, and government buildings in Nepal to provide reliable, sustainable electricity access.",
+    "categories": [
+      "agritech",
+      "ngo-nonprofit"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "ngo",
+    "founded": 2013,
+    "employees_nepal": null,
+    "linkedin": "https://www.linkedin.com/company/sunfarmer",
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "solar-energy",
+      "YC",
+      "nonprofit",
+      "renewable-energy",
+      "sustainable-development"
+    ]
+  },
+  {
+    "name": "Swift Technology",
+    "slug": "swift-technology",
+    "website": "https://swift.com.np",
+    "description": "FinTech and banking solutions company established in 2007, specializing in digital financial services, mobile banking applications, remittance platforms, and mobile wallet development.",
+    "categories": [
+      "fintech",
+      "enterprise-software"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "enterprise",
+    "founded": 2007,
+    "employees_nepal": "50-200",
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "fintech",
+      "mobile-banking",
+      "remittance",
+      "digital-finance"
+    ]
+  },
+  {
+    "name": "Swivt Nepal",
+    "slug": "swivt-nepal",
+    "website": "https://swivt.com",
+    "description": "IT outsourcing company based in Kathmandu delivering software development and technology services to international clients.",
+    "categories": [
+      "outsourcing"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "software"
+    ]
+  },
+  {
+    "name": "TechVortex",
+    "slug": "techvortex",
+    "website": "https://techvortex.com.np",
+    "description": "IT outsourcing company based in Kathmandu providing custom software development, web, and mobile solutions.",
+    "categories": [
+      "outsourcing"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "web",
+      "mobile",
+      "software"
+    ]
+  },
+  {
+    "name": "TeleUpachar",
+    "slug": "teleupachar",
+    "website": "https://teleupachar.com",
+    "description": "Telemedicine platform connecting 1,500+ patients with 100+ NMC-registered doctors across Nepal for video, audio, and chat-based consultations in multiple medical specialties.",
+    "categories": [
+      "healthtech"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "telemedicine",
+      "healthtech",
+      "NMC-doctors",
+      "teleconsultation"
+    ]
+  },
+  {
+    "name": "ThreatNix",
+    "slug": "threatnix",
+    "website": "https://threatnix.io",
+    "description": "Cybersecurity company providing security audits, vulnerability assessments, penetration testing, custom security tool development, incident response, and managed security services.",
+    "categories": [
+      "cybersecurity"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": "https://www.linkedin.com/company/threatnix",
+    "github": "https://github.com/threatnix",
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "cybersecurity",
+      "penetration-testing",
+      "VAPT",
+      "incident-response",
+      "managed-security"
+    ]
+  },
+  {
+    "name": "Tootle",
+    "slug": "tootle",
+    "website": "https://tootle.app",
+    "description": "Nepal's first ride-sharing platform (2016) offering bike taxis, car rides, food delivery, and parcel delivery services across Kathmandu and other major cities.",
+    "categories": [
+      "logistics-mobility"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": 2016,
+    "employees_nepal": "50-200",
+    "linkedin": "https://www.linkedin.com/company/tootle",
+    "github": null,
+    "careers": "https://tootle.app/careers",
+    "verified": true,
+    "tags": [
+      "ride-sharing",
+      "food-delivery",
+      "logistics",
+      "mobility",
+      "pioneer"
+    ]
+  },
+  {
+    "name": "Trackon",
+    "slug": "trackon",
+    "website": "https://trackon.com",
+    "description": "GPS and cloud-based real-time vehicle tracking platform with geofencing, route optimization, and driver behavior monitoring for fleet management in Nepal.",
+    "categories": [
+      "saas-product",
+      "logistics-mobility"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "GPS",
+      "fleet-management",
+      "vehicle-tracking",
+      "SaaS",
+      "logistics"
+    ]
+  },
+  {
+    "name": "Trawex Technologies",
+    "slug": "trawex-technologies",
+    "website": "https://trawex.com",
+    "description": "Travel portal development company building booking platforms for travel agencies and tour operators, enabling online hotel, flight, and package reservations.",
+    "categories": [
+      "travel-tourism",
+      "enterprise-software"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "travel-tech",
+      "booking-platform",
+      "travel-portal",
+      "tour-operator"
+    ]
+  },
+  {
+    "name": "TreeLeaf",
+    "slug": "treeleaf",
+    "website": "https://treeleaf.ai",
+    "description": "AI and machine learning company based in Kathmandu building intelligent systems for computer vision, NLP, and data analytics.",
+    "categories": [
+      "artificial-intelligence",
+      "machine-learning"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "ai",
+      "ml",
+      "computer-vision",
+      "nlp"
+    ]
+  },
+  {
+    "name": "UBA Solutions",
+    "slug": "uba-solutions",
+    "website": "https://ubasolutions.com.np",
+    "description": "IT outsourcing and enterprise software company based in Kathmandu delivering business technology solutions.",
+    "categories": [
+      "outsourcing",
+      "enterprise-software"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "enterprise",
+      "software"
+    ]
+  },
+  {
+    "name": "Upaya",
+    "slug": "upaya",
+    "website": "https://upaya.com.np",
+    "description": "Technology-driven logistics company with 5M+ delivered orders, 4,000+ delivery locations, and on-demand transport services providing last-mile delivery across Nepal.",
+    "categories": [
+      "logistics-mobility"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": "100+",
+    "linkedin": "https://www.linkedin.com/company/upaya-logistics",
+    "github": null,
+    "careers": "https://upaya.com.np/careers",
+    "verified": true,
+    "tags": [
+      "logistics",
+      "last-mile-delivery",
+      "e-commerce-logistics",
+      "on-demand"
+    ]
+  },
+  {
+    "name": "Vairav Technology",
+    "slug": "vairav-technology",
+    "website": "https://vairavtech.com",
+    "description": "Managed cybersecurity company providing CSOCaaS, penetration testing, IS audits, GRC services, and information security consultancy to organizations across Nepal.",
+    "categories": [
+      "cybersecurity"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "CSOCaaS",
+      "managed-security",
+      "GRC",
+      "IS-audit",
+      "cybersecurity"
+    ]
+  },
+  {
+    "name": "Varosa Technology",
+    "slug": "varosa-technology",
+    "website": "https://varosa.com.np",
+    "description": "IT outsourcing company based in Kathmandu providing software development and technology consulting services.",
+    "categories": [
+      "outsourcing"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "software",
+      "consulting"
+    ]
+  },
+  {
+    "name": "Verisk Nepal",
+    "slug": "verisk-nepal",
+    "website": "https://verisknepal.com.np",
+    "description": "Nepal engineering center of Verisk Analytics (NASDAQ: VRSK), specializing in insurance underwriting software, claims processing, and actuarial risk assessment technology.",
+    "categories": [
+      "data-science",
+      "insurance-tech",
+      "enterprise-software"
+    ],
+    "headquarters": "Jersey City, New Jersey, USA",
+    "nepal_office": "Kathmandu, Nepal",
+    "nepali_founder": false,
+    "company_type": "international",
+    "founded": null,
+    "employees_nepal": "500+",
+    "linkedin": "https://www.linkedin.com/company/verisk-analytics",
+    "github": null,
+    "careers": "https://verisknepal.com.np/careers",
+    "verified": true,
+    "tags": [
+      "insurance-tech",
+      "analytics",
+      "NASDAQ",
+      "US-company",
+      "GCC",
+      "engineering-center"
+    ]
+  },
+  {
+    "name": "Vivasoft",
+    "slug": "vivasoft",
+    "website": "https://vivasoftltd.com",
+    "description": "Software development company since 2016 specializing in custom software, mobile apps, AI/ML, blockchain, DeFi, NFTs, and Web3 solutions for global clients.",
+    "categories": [
+      "outsourcing",
+      "blockchain-web3",
+      "artificial-intelligence"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": 2016,
+    "employees_nepal": "50-150",
+    "linkedin": "https://www.linkedin.com/company/vivasoft",
+    "github": null,
+    "careers": "https://vivasoftltd.com/careers",
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "blockchain",
+      "AI",
+      "Web3",
+      "DeFi",
+      "mobile"
+    ]
+  },
+  {
+    "name": "Websoft Technology Nepal",
+    "slug": "websoft-technology",
+    "website": "https://websoft.com.np",
+    "description": "Pokhara-based software company offering IT outsourcing, web hosting, cloud services, and custom software development from Nepal's second-largest city.",
+    "categories": [
+      "outsourcing",
+      "cloud-devops"
+    ],
+    "headquarters": "Pokhara, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "outsourcing",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "pokhara",
+      "outsourcing",
+      "hosting",
+      "cloud",
+      "web-development"
+    ]
+  },
+  {
+    "name": "WebtechNepal",
+    "slug": "webtechnepal",
+    "website": "https://webtechnepal.com",
+    "description": "Web and mobile application development company providing end-to-end digital solutions including custom software, mobile apps, and digital transformation services.",
+    "categories": [
+      "web-development",
+      "mobile-development"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "web-development",
+      "mobile",
+      "custom-software"
+    ]
+  },
+  {
+    "name": "World Distribution Nepal",
+    "slug": "world-distribution-nepal",
+    "website": "https://worlddistribution.com.np",
+    "description": "IT distribution and services company based in Kathmandu supplying technology products and IT infrastructure solutions.",
+    "categories": [
+      "it-services"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "it-distribution",
+      "infrastructure",
+      "it-services"
+    ]
+  },
+  {
+    "name": "Yarsa Games",
+    "slug": "yarsa-games",
+    "website": "https://yarsagames.com",
+    "description": "Leading Nepali mobile game studio with 12+ games and 120M+ total downloads. Known for international hits and building games rooted in South Asian culture.",
+    "categories": [
+      "gaming"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": "50-100",
+    "linkedin": "https://www.linkedin.com/company/yarsa-labs",
+    "github": "https://github.com/yarsa-games",
+    "careers": "https://yarsagames.com/careers",
+    "verified": true,
+    "tags": [
+      "mobile-games",
+      "game-studio",
+      "South-Asian-games",
+      "indie-games"
+    ]
+  },
+  {
+    "name": "Yeti Studio",
+    "slug": "yeti-studio",
+    "website": "https://yetistudio.co",
+    "description": "Award-winning digital agency and software studio offering UI/UX design, web development, mobile app development, digital marketing, branding, and SEO services.",
+    "categories": [
+      "digital-agency",
+      "web-development"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": "20-50",
+    "linkedin": "https://www.linkedin.com/company/yeti-studio",
+    "github": null,
+    "careers": "https://yetistudio.co/careers",
+    "verified": true,
+    "tags": [
+      "UI-UX",
+      "digital-agency",
+      "branding",
+      "web",
+      "mobile",
+      "SEO"
+    ]
+  },
+  {
+    "name": "Yeti Tech",
+    "slug": "yeti-tech",
+    "website": "https://yetitech.com.np",
+    "description": "Growing information technology company using modern technologies to deliver software solutions and IT services to businesses in Nepal and internationally.",
+    "categories": [
+      "web-development",
+      "enterprise-software"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "software",
+      "IT-services",
+      "modern-tech"
+    ]
+  },
+  {
+    "name": "Yomari Company (YC)",
+    "slug": "yomari-company",
+    "website": "https://yomari.com",
+    "description": "IT outsourcing and SaaS company based in Kathmandu delivering software products and technology services.",
+    "categories": [
+      "outsourcing",
+      "saas"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "startup",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "outsourcing",
+      "saas",
+      "software"
+    ]
+  },
+  {
+    "name": "Young Innovations",
+    "slug": "young-innovations",
+    "website": "https://younginnovations.com.np",
+    "description": "Enterprise SaaS and GovTech company based in Kathmandu building open data platforms and digital public goods for governments.",
+    "categories": [
+      "saas",
+      "enterprise-software"
+    ],
+    "headquarters": "Kathmandu, Nepal",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "enterprise",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "saas",
+      "govtech",
+      "open-data",
+      "enterprise"
+    ]
+  },
+  {
+    "name": "ZakiPoint Health",
+    "slug": "zakipoint-health",
+    "website": "https://zakipointhealth.com",
+    "description": "US healthcare analytics company with Nepal operations, delivering health data analytics and population health management solutions.",
+    "categories": [
+      "healthtech"
+    ],
+    "headquarters": "USA / Kathmandu",
+    "nepal_office": true,
+    "nepali_founder": true,
+    "company_type": "international",
+    "founded": null,
+    "employees_nepal": null,
+    "linkedin": null,
+    "github": null,
+    "careers": null,
+    "verified": true,
+    "tags": [
+      "healthtech",
+      "us-healthcare",
+      "analytics",
+      "population-health"
+    ]
+  }
+]

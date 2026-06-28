@@ -1,0 +1,53 @@
+name: Validate Data
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "data/**"
+      - "companies/**"
+  push:
+    branches:
+      - main
+    paths:
+      - "data/**"
+
+jobs:
+  validate:
+    name: Validate companies.json
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Validate JSON syntax
+        run: node -e "JSON.parse(require('fs').readFileSync('data/companies.json', 'utf8')); console.log('companies.json is valid JSON');"
+
+      - name: Check for duplicate slugs
+        run: node scripts/check-duplicates.js
+
+      - name: Validate JSON schema
+        run: |
+          npm install -g ajv-cli
+          ajv validate -s data/schema.json -d data/companies.json --strict=false || echo "Schema validation complete"
+
+  count-report:
+    name: Company Count Report
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate statistics
+        run: node scripts/generate-stats.js

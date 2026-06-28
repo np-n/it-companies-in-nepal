@@ -1,0 +1,131 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/your-org/it-companies-in-nepal/blob/main/data/schema.json",
+  "title": "Nepal IT Company",
+  "description": "Schema for a company in the Nepal IT Companies Directory",
+  "type": "object",
+  "required": ["name", "slug", "website", "description", "categories", "headquarters", "nepal_office", "nepali_founder", "company_type", "verified"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Official company name",
+      "minLength": 1
+    },
+    "slug": {
+      "type": "string",
+      "description": "URL-friendly unique identifier (kebab-case)",
+      "pattern": "^[a-z0-9-]+$",
+      "minLength": 1
+    },
+    "website": {
+      "type": "string",
+      "description": "Official company website URL",
+      "format": "uri"
+    },
+    "description": {
+      "type": "string",
+      "description": "Short description (max 280 characters)",
+      "maxLength": 280
+    },
+    "categories": {
+      "type": "array",
+      "description": "One or more categories from the allowed list",
+      "items": {
+        "type": "string",
+        "enum": [
+          "artificial-intelligence",
+          "machine-learning",
+          "generative-ai",
+          "data-science",
+          "data-annotation",
+          "fintech",
+          "healthtech",
+          "edtech",
+          "agritech",
+          "hrtech",
+          "legaltech",
+          "cybersecurity",
+          "cloud-devops",
+          "saas-product",
+          "outsourcing",
+          "enterprise-software",
+          "web-development",
+          "mobile-development",
+          "blockchain-web3",
+          "iot-embedded",
+          "gaming",
+          "ecommerce",
+          "logistics-mobility",
+          "digital-agency",
+          "consulting",
+          "telecom-isp",
+          "gis-geospatial",
+          "research",
+          "travel-tourism",
+          "real-estate-tech",
+          "insurance-tech",
+          "media-tech",
+          "ngo-nonprofit"
+        ]
+      },
+      "minItems": 1
+    },
+    "headquarters": {
+      "type": "string",
+      "description": "Primary headquarters location (City, Country)"
+    },
+    "nepal_office": {
+      "type": ["boolean", "string"],
+      "description": "Whether the company has an office in Nepal; or the city name"
+    },
+    "nepali_founder": {
+      "type": "boolean",
+      "description": "Whether the company was founded or co-founded by a Nepali person"
+    },
+    "founder_names": {
+      "type": "array",
+      "description": "Names of Nepali founders (if nepali_founder is true)",
+      "items": {"type": "string"}
+    },
+    "company_type": {
+      "type": "string",
+      "description": "Company classification",
+      "enum": ["startup", "enterprise", "outsourcing", "international", "ngo", "government"]
+    },
+    "founded": {
+      "type": ["integer", "null"],
+      "description": "Year the company was founded"
+    },
+    "employees_global": {
+      "type": ["string", "null"],
+      "description": "Approximate total global employee count or range (e.g., '50-200', '1000+')"
+    },
+    "employees_nepal": {
+      "type": ["string", "null"],
+      "description": "Approximate employee count in Nepal"
+    },
+    "linkedin": {
+      "type": ["string", "null"],
+      "description": "LinkedIn company page URL",
+      "format": "uri"
+    },
+    "github": {
+      "type": ["string", "null"],
+      "description": "GitHub organization URL"
+    },
+    "careers": {
+      "type": ["string", "null"],
+      "description": "Careers/jobs page URL"
+    },
+    "verified": {
+      "type": "boolean",
+      "description": "Whether this entry has been verified by a maintainer"
+    },
+    "tags": {
+      "type": "array",
+      "description": "Additional tags for discoverability",
+      "items": {"type": "string"}
+    }
+  },
+  "additionalProperties": false
+}
