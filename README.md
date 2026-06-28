@@ -16,15 +16,15 @@ This repository is a community-maintained, production-quality directory of IT an
 
 **How this differs from existing lists:**
 
-| Feature | This repo | mesaugat/tech-companies-in-nepal | sparshrestha/tech-in-nepal |
-|---------|-----------|----------------------------------|---------------------------|
-| Individual company pages | ✅ | No | No |
-| Structured JSON/CSV/YAML data | ✅ | No | No |
-| JSON Schema validation | ✅ | No | No |
-| Metadata (founded, employees, LinkedIn) | ✅ | No | No |
-| GitHub Actions CI | ✅ | No | No |
-| Category taxonomy | 17 categories | None | Basic |
-| Verified sources required | ✅ | No | No |
+| Feature | This repo | Typical community lists |
+|---------|-----------|------------------------|
+| Individual company pages | ✅ | No |
+| Structured JSON/CSV/YAML data | ✅ | No |
+| JSON Schema validation | ✅ | No |
+| Metadata (founded, employees, LinkedIn) | ✅ | No |
+| GitHub Actions CI | ✅ | No |
+| Category taxonomy | 17 categories | Basic or none |
+| Verified sources required | ✅ | No |
 
 ---
 
