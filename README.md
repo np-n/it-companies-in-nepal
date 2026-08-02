@@ -2,7 +2,7 @@
 
 > The most comprehensive open-source directory of IT and software companies connected to Nepal — with structured data, individual company pages, and community-maintained accuracy.
 
-[![Companies](https://img.shields.io/badge/Companies-130-blue?style=flat-square)](companies/)
+[![Companies](https://img.shields.io/badge/Companies-151-blue?style=flat-square)](companies/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 [![Validate](https://img.shields.io/github/actions/workflow/status/your-org/it-companies-in-nepal/validate.yml?label=validate&style=flat-square)](/.github/workflows/validate.yml)
@@ -32,14 +32,14 @@ This repository is a community-maintained, production-quality directory of IT an
 
 | Metric | Count |
 |--------|-------|
-| Total companies | 130 |
+| Total companies | 151 |
 | Categories | 17 |
-| Nepali-founded companies | 120+ |
-| International companies with Nepal ops | 15+ |
-| FinTech companies | 11 |
-| AI / ML companies | 26 |
+| Nepali-founded companies | 139+ |
+| International companies with Nepal ops | 16+ |
+| FinTech companies | 8 |
+| AI / ML companies | 24 |
 | EdTech companies | 10 |
-| Outsourcing companies | 24 |
+| Outsourcing companies | 21 |
 
 ---
 
@@ -64,21 +64,21 @@ A company qualifies for inclusion if it meets **at least one** of the following:
 
 | Category | Companies | Page |
 |----------|-----------|------|
-| Artificial Intelligence & ML | 26 | [View](categories/artificial-intelligence.md) |
-| Digital Agencies | 15 | [View](categories/digital-agencies.md) |
-| Enterprise Software | 11 | [View](categories/enterprise-software.md) |
-| IT Outsourcing | 24 | [View](categories/outsourcing.md) |
+| Artificial Intelligence & ML | 24 | [View](categories/artificial-intelligence.md) |
+| Digital Agencies | 11 | [View](categories/digital-agencies.md) |
+| Enterprise Software | 15 | [View](categories/enterprise-software.md) |
+| IT Outsourcing | 21 | [View](categories/outsourcing.md) |
 | EdTech | 10 | [View](categories/edtech.md) |
 | E-commerce & Logistics | 10 | [View](categories/ecommerce-logistics.md) |
-| IoT & Embedded Systems | 8 | [View](categories/iot-embedded.md) |
-| FinTech & Payments | 11 | [View](categories/fintech.md) |
+| IoT & Embedded Systems | 9 | [View](categories/iot-embedded.md) |
+| FinTech & Payments | 8 | [View](categories/fintech.md) |
 | HealthTech | 9 | [View](categories/healthtech.md) |
-| Data Science & Analytics | 10 | [View](categories/data-science.md) |
+| Data Science & Analytics | 7 | [View](categories/data-science.md) |
 | SaaS & Products | 9 | [View](categories/saas-product.md) |
 | HRTech | 5 | [View](categories/hrtech.md) |
-| Cloud & DevOps | 5 | [View](categories/cloud-devops.md) |
-| Cybersecurity | 8 | [View](categories/cybersecurity.md) |
-| Gaming | 3 | [View](categories/gaming.md) |
+| Cloud & DevOps | 6 | [View](categories/cloud-devops.md) |
+| Cybersecurity | 7 | [View](categories/cybersecurity.md) |
+| Gaming | 4 | [View](categories/gaming.md) |
 | AgriTech | 3 | [View](categories/agritech.md) |
 | Blockchain & Web3 | 3 | [View](categories/blockchain-web3.md) |
 
@@ -96,9 +96,14 @@ A company qualifies for inclusion if it meets **at least one** of the following:
 | [Agora IT](companies/agora-it.md) | 💻 IT Outsourcing | Kathmandu | Yes | Outsourcing | [Profile](companies/agora-it.md) |
 | [AITD International](companies/aitd-international.md) | 💻 IT Outsourcing | Kathmandu | Yes | Outsourcing | [Profile](companies/aitd-international.md) |
 | [Amnil Technology](companies/amnil-technology.md) | 🤖 IT Outsourcing, AI | Kathmandu | Yes | Outsourcing | [Profile](companies/amnil-technology.md) |
+| [Angelswing](companies/angelswing.md) | 📡 IoT, GIS & Geospatial | Kathmandu | No | International | [Profile](companies/angelswing.md) |
+| [Aqore Nepal](companies/aqore-nepal.md) | 👥 Enterprise Software, HRTech | Kathmandu | Yes | International | [Profile](companies/aqore-nepal.md) |
 | [Aqysta](companies/aqysta.md) | 📡 AgriTech, IoT | Kathmandu | Yes | Startup | [Profile](companies/aqysta.md) |
 | **── B ──** | | | | | |
+| [Bajra Technologies](companies/bajra-technologies.md) | 💻 IT Outsourcing | Kathmandu | Yes | Outsourcing | [Profile](companies/bajra-technologies.md) |
 | [Bhoos](companies/bhoos.md) | 🎮 Gaming | Kathmandu | Yes | Startup | [Profile](companies/bhoos.md) |
+| [Bidhee](companies/bidhee.md) | 🏢 Enterprise Software | Kathmandu | Yes | Enterprise | [Profile](companies/bidhee.md) |
+| [BitsKraft](companies/bitskraft.md) | 🤖 IT Outsourcing, AI, ML | Kathmandu | Yes | Outsourcing | [Profile](companies/bitskraft.md) |
 | [Bottle Technology](companies/bottle-technology.md) | 💻 Web Development | Kathmandu | Yes | Startup | [Profile](companies/bottle-technology.md) |
 | [Brain Digit IT](companies/brain-digit-it.md) | 💻 Web Development | Kathmandu | Yes | Startup | [Profile](companies/brain-digit-it.md) |
 | [Brand IT](companies/brand-it.md) | 🎨 Digital Agencies | Kathmandu | Yes | Startup | [Profile](companies/brand-it.md) |
@@ -116,12 +121,14 @@ A company qualifies for inclusion if it meets **at least one** of the following:
 | [Cynical Technology](companies/cynical-technology.md) | 🔐 Cybersecurity | Kathmandu | Yes | Startup | [Profile](companies/cynical-technology.md) |
 | **── D ──** | | | | | |
 | [Daraz Nepal](companies/daraz-nepal.md) | 🛒 E-commerce | Kathmandu | No | International | [Profile](companies/daraz-nepal.md) |
+| [DataHub Nepal](companies/datahub-nepal.md) | ☁️ Cloud & DevOps, AI | Kathmandu | Yes | Enterprise | [Profile](companies/datahub-nepal.md) |
 | [Deerwalk (Cedar Gate)](companies/deerwalk.md) | 📊 HealthTech, Data Science | Kathmandu | Yes | International | [Profile](companies/deerwalk.md) |
 | [Delta Sales App](companies/delta-sales-app.md) | 📦 SaaS, Enterprise Software | Kathmandu | Yes | Startup | [Profile](companies/delta-sales-app.md) |
 | [Digital Pathshala](companies/digital-pathshala.md) | 📚 EdTech | Kathmandu | Yes | Startup | [Profile](companies/digital-pathshala.md) |
 | [DIGNEP](companies/dignep.md) | 🏛️ Digital Inclusion | Kathmandu | Yes | NGO | [Profile](companies/dignep.md) |
 | [Dlytica](companies/dlytica.md) | 🤖 Data Science, AI | Kathmandu | Yes | Startup | [Profile](companies/dlytica.md) |
 | [Docsumo](companies/docsumo.md) | 🤖 AI, Document AI | Kathmandu / Mumbai | Yes | Startup | [Profile](companies/docsumo.md) |
+| [Dogma Group](companies/dogma-group.md) | 🏢 Enterprise Software | Kathmandu | No | International | [Profile](companies/dogma-group.md) |
 | [Duplex Technology](companies/duplex-tech.md) | 💻 Web Development | Kathmandu | Yes | Startup | [Profile](companies/duplex-tech.md) |
 | **── E ──** | | | | | |
 | [E-Booking Nepal](companies/e-booking-nepal.md) | ✈️ Travel & Tourism | Kathmandu | Yes | Startup | [Profile](companies/e-booking-nepal.md) |
@@ -152,6 +159,7 @@ A company qualifies for inclusion if it meets **at least one** of the following:
 | [Hajir HRMS](companies/hajir-hrms.md) | 👥 HRTech, SaaS | Kathmandu | Yes | Startup | [Profile](companies/hajir-hrms.md) |
 | [Hamro Doctor](companies/hamro-doctor.md) | 🏥 HealthTech | Kathmandu | Yes | Startup | [Profile](companies/hamro-doctor.md) |
 | [Happy Minds](companies/happy-minds.md) | 🏥 HealthTech, Mental Health | Kathmandu | Yes | Startup | [Profile](companies/happy-minds.md) |
+| [Himalaya AI Labs](companies/himalaya-ai-labs.md) | 🤖 AI, ML, Research | Nepal | Yes | NGO | [Profile](companies/himalaya-ai-labs.md) |
 | [Home Automation Nepal](companies/home-automation-nepal.md) | 📡 IoT, Smart Home | Kathmandu | Yes | Startup | [Profile](companies/home-automation-nepal.md) |
 | **── I ──** | | | | | |
 | [IME Digital](companies/ime-digital.md) | 💰 FinTech, Remittance | Kathmandu | Yes | Enterprise | [Profile](companies/ime-digital.md) |
@@ -164,13 +172,16 @@ A company qualifies for inclusion if it meets **at least one** of the following:
 | [IT Service Nepal](companies/it-service-nepal.md) | 🔧 IT Services | Kathmandu | Yes | Startup | [Profile](companies/it-service-nepal.md) |
 | **── K ──** | | | | | |
 | [Khalti](companies/khalti.md) | 💰 FinTech, Payments | Kathmandu | Yes | Startup | [Profile](companies/khalti.md) |
+| [Kimbu Tech](companies/kimbu-tech.md) | 💻 IT Outsourcing | Kathmandu | Yes | Outsourcing | [Profile](companies/kimbu-tech.md) |
 | **── L ──** | | | | | |
 | [Labrys](companies/labrys.md) | 🤖 Blockchain | Kathmandu | Yes | Startup | [Profile](companies/labrys.md) |
 | [Lamina Labs](companies/lamina-labs.md) | 🤖 AI, NLP | Kathmandu | Yes | Startup | [Profile](companies/lamina-labs.md) |
 | [Leapfrog Technology](companies/leapfrog-technology.md) | 🤖 IT Outsourcing, AI | Kathmandu | Yes | Outsourcing | [Profile](companies/leapfrog-technology.md) |
 | [LIS Nepal](companies/lis-nepal.md) | 🏢 Enterprise Software | Kathmandu | Yes | Enterprise | [Profile](companies/lis-nepal.md) |
 | [Logicabeans](companies/logicabeans.md) | 💻 IT Outsourcing | Kathmandu | Yes | Outsourcing | [Profile](companies/logicabeans.md) |
+| [Logictive Solutions](companies/logictive-solutions.md) | 💻 IT Outsourcing, Data Annotation | Kathmandu | Yes | Outsourcing | [Profile](companies/logictive-solutions.md) |
 | [LogPoint](companies/logpoint.md) | 🔐 Cybersecurity | Kathmandu | Yes | International | [Profile](companies/logpoint.md) |
+| [LotusSoft](companies/lotussoft.md) | 💻 Web Development, Enterprise Software | Lalitpur | Yes | Startup | [Profile](companies/lotussoft.md) |
 | **── M ──** | | | | | |
 | [Maitri Service Health](companies/maitri-service-health.md) | 🏥 HealthTech | USA / Kathmandu | Yes | International | [Profile](companies/maitri-service-health.md) |
 | [Mavorion Systems](companies/mavorion-systems.md) | 🎨 Digital Agencies | Kathmandu | Yes | Startup | [Profile](companies/mavorion-systems.md) |
@@ -187,10 +198,12 @@ A company qualifies for inclusion if it meets **at least one** of the following:
 | [Nexalaris Tech](companies/nexalaris-tech.md) | 🎨 Digital Agencies | Kathmandu | Yes | Startup | [Profile](companies/nexalaris-tech.md) |
 | [Nimble HRMS](companies/nimble-hrms.md) | 👥 HRTech, SaaS | Kathmandu | Yes | Startup | [Profile](companies/nimble-hrms.md) |
 | [Niural AI](companies/niural-ai.md) | 🤖 AI, HRTech | USA / Kathmandu | Yes | International | [Profile](companies/niural-ai.md) |
+| [Novelty Technology](companies/novelty-technology.md) | 💻 IT Outsourcing, HealthTech | Kathmandu | No | International | [Profile](companies/novelty-technology.md) |
 | [Now CFO](companies/now-cfo.md) | 💰 FinTech, SaaS | Kathmandu | Yes | Startup | [Profile](companies/now-cfo.md) |
 | [NRS Nepal](companies/nrs-nepal.md) | 🎨 Digital Agencies | Kathmandu | Yes | Startup | [Profile](companies/nrs-nepal.md) |
 | [NumericalMind](companies/numericalmind.md) | 🤖 Data Science, AI | Kathmandu | Yes | Startup | [Profile](companies/numericalmind.md) |
 | **── O ──** | | | | | |
+| [OmnicomMediaGroup Nepal](companies/omnicommediagroup-nepal.md) | 💻 IT Outsourcing, Media Tech | Kathmandu | No | International | [Profile](companies/omnicommediagroup-nepal.md) |
 | [Outcode](companies/outcode.md) | 💻 IT Outsourcing | Kathmandu | Yes | Outsourcing | [Profile](companies/outcode.md) |
 | [Outside Design and Technology Studio](companies/outside-design.md) | 🎨 Digital Agencies | Kathmandu | Yes | Startup | [Profile](companies/outside-design.md) |
 | **── P ──** | | | | | |
@@ -198,6 +211,8 @@ A company qualifies for inclusion if it meets **at least one** of the following:
 | [Pagoda Labs](companies/pagoda-labs.md) | 💻 IT Outsourcing | Kathmandu | Yes | Startup | [Profile](companies/pagoda-labs.md) |
 | [Pathao](companies/pathao.md) | 🚚 Logistics, Mobility | Kathmandu / Dhaka | Yes | Startup | [Profile](companies/pathao.md) |
 | [Plexler](companies/plexler.md) | 🎨 Digital Agencies | Kathmandu | Yes | Startup | [Profile](companies/plexler.md) |
+| [Prixa Technologies](companies/prixa-technologies.md) | 🤖 Enterprise Software, AI | Lalitpur | Yes | Startup | [Profile](companies/prixa-technologies.md) |
+| [Probits](companies/probits.md) | 💻 IT Outsourcing | Lalitpur | No | International | [Profile](companies/probits.md) |
 | [Programiz](companies/programiz.md) | 📚 EdTech | Biratnagar / Remote | Yes | Startup | [Profile](companies/programiz.md) |
 | [Proshore](companies/proshore.md) | 💻 IT Outsourcing | Kathmandu | Yes | Outsourcing | [Profile](companies/proshore.md) |
 | **── Q ──** | | | | | |
@@ -209,7 +224,10 @@ A company qualifies for inclusion if it meets **at least one** of the following:
 | [Ribera Solutions](companies/ribera-solutions.md) | 🎨 Digital Agencies | Kathmandu | Yes | Startup | [Profile](companies/ribera-solutions.md) |
 | [RigoHR](companies/rigohr.md) | 👥 HRTech, SaaS | Kathmandu | Yes | Startup | [Profile](companies/rigohr.md) |
 | **── S ──** | | | | | |
+| [SAGEA](companies/sagea.md) | 🤖 Artificial Intelligence | Bhaktapur | Yes | Startup | [Profile](companies/sagea.md) |
 | [Sastodeal](companies/sastodeal.md) | 🛒 E-commerce | Kathmandu | Yes | Startup | [Profile](companies/sastodeal.md) |
+| [Simjung](companies/simjung.md) | 💻 IT Outsourcing, Data Annotation | Kathmandu | Yes | Outsourcing | [Profile](companies/simjung.md) |
+| [Smart Data Solutions](companies/smart-data-solutions.md) | 🏥 HealthTech, IT Outsourcing | Lalitpur | No | International | [Profile](companies/smart-data-solutions.md) |
 | [Smart Studio](companies/smart-studio.md) | 🎨 Digital Agencies | Kathmandu | Yes | Startup | [Profile](companies/smart-studio.md) |
 | [Softnep](companies/softnep.md) | 💻 IT Outsourcing | Kathmandu | Yes | Outsourcing | [Profile](companies/softnep.md) |
 | [Sparrow SMS](companies/sparrow-sms.md) | 📦 SaaS, Messaging | Kathmandu | Yes | Startup | [Profile](companies/sparrow-sms.md) |
@@ -217,8 +235,10 @@ A company qualifies for inclusion if it meets **at least one** of the following:
 | [Swift Technology](companies/swift-technology.md) | 🎨 Digital Agencies | Kathmandu | Yes | Startup | [Profile](companies/swift-technology.md) |
 | [Swivt Nepal](companies/swivt-nepal.md) | 💻 IT Outsourcing | Kathmandu | Yes | Outsourcing | [Profile](companies/swivt-nepal.md) |
 | **── T ──** | | | | | |
+| [Tech Jar](companies/tech-jar.md) | 💻 IT Outsourcing | Kathmandu | Yes | Outsourcing | [Profile](companies/tech-jar.md) |
 | [TechVortex](companies/techvortex.md) | 💻 IT Outsourcing | Kathmandu | Yes | Outsourcing | [Profile](companies/techvortex.md) |
 | [Teleupachar](companies/teleupachar.md) | 🏥 HealthTech, Telemedicine | Kathmandu | Yes | Startup | [Profile](companies/teleupachar.md) |
+| [Teslatech](companies/teslatech.md) | 🎮 Gaming | Lalitpur | Yes | Startup | [Profile](companies/teslatech.md) |
 | [ThreatNix](companies/threatnix.md) | 🔐 Cybersecurity | Kathmandu | Yes | Startup | [Profile](companies/threatnix.md) |
 | [Tootle](companies/tootle.md) | 🚚 Logistics, Mobility | Kathmandu | Yes | Startup | [Profile](companies/tootle.md) |
 | [Trackon](companies/trackon.md) | 📦 SaaS, Logistics | Kathmandu | Yes | Startup | [Profile](companies/trackon.md) |
@@ -232,6 +252,7 @@ A company qualifies for inclusion if it meets **at least one** of the following:
 | [Varosa Technology](companies/varosa-technology.md) | 💻 IT Outsourcing | Kathmandu | Yes | Outsourcing | [Profile](companies/varosa-technology.md) |
 | [Verisk Nepal](companies/verisk-nepal.md) | 📊 Insurance, Data Science | Kathmandu | No | International | [Profile](companies/verisk-nepal.md) |
 | [Vivasoft](companies/vivasoft.md) | 💻 IT Outsourcing | Kathmandu | Yes | Outsourcing | [Profile](companies/vivasoft.md) |
+| [Vrit Technologies](companies/vrit-technologies.md) | 🔐 IT Outsourcing, Cybersecurity | Kathmandu | Yes | Outsourcing | [Profile](companies/vrit-technologies.md) |
 | **── W ──** | | | | | |
 | [Websoft Technology Nepal](companies/websoft-technology.md) | 💻 IT Outsourcing | Pokhara | Yes | Outsourcing | [Profile](companies/websoft-technology.md) |
 | [WebtechNepal](companies/webtechnepal.md) | 💻 Web Development | Kathmandu | Yes | Startup | [Profile](companies/webtechnepal.md) |

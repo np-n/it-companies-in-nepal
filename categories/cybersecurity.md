@@ -14,6 +14,7 @@ Nepal's cybersecurity industry has matured rapidly, with CryptoGen Nepal achievi
 | [Green Tick Nepal](../companies/green-tick-nepal.md) | Nepal's first next-gen SIEM (GKavach); ISO 9001 & 27001 | Enterprise | — |
 | [ThreatNix](../companies/threatnix.md) | VAPT, custom tools, managed security, and incident response | Startup | — |
 | [Vairav Technology](../companies/vairav-technology.md) | CSOCaaS, penetration testing, GRC, and IS consultancy | Startup | — |
+| [Vrit Technologies](../companies/vrit-technologies.md) | Cybersecurity, DevOps, and cloud services outsourcing | Outsourcing | [Apply](https://vrittechnologies.com/career) |
 
 ## Key Facts
 

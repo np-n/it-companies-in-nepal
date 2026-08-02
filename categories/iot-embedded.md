@@ -6,6 +6,7 @@
 
 | Company | Description | Type | Careers |
 |---------|-------------|------|---------|
+| [Angelswing](../companies/angelswing.md) | Drone data and digital twin platform for construction | International | [Apply](https://angelswing.io) |
 | [Bottle Technology](../companies/bottle-technology.md) | IoT for digital payments and alternative finance | Startup | — |
 | [Crimson Tech](../companies/crimson-tech.md) | Computer vision, AI/ML, IoT, and industrial automation | Startup | — |
 | [Global IOT Nepal](../companies/global-iot-nepal.md) | IoT, drones, data science, and AI training | Startup | — |
