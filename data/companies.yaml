@@ -83,6 +83,38 @@ companies:
     careers: null
     verified: true
     tags: ["outsourcing", "ai", "software"]
+  - name: Angelswing
+    slug: angelswing
+    website: "https://angelswing.io"
+    description: South Korean drone-data and digital twin platform for construction/infrastructure monitoring, with an engineering team based in Kathmandu, Nepal.
+    categories: ["gis-geospatial", "iot-embedded"]
+    headquarters: "Seoul, South Korea"
+    nepal_office: Kathmandu
+    nepali_founder: false
+    company_type: international
+    founded: 2016
+    employees_nepal: null
+    linkedin: "https://www.linkedin.com/company/angelswing"
+    github: null
+    careers: "https://angelswing.io"
+    verified: true
+    tags: ["drone-data", "gis", "contech", "digital-twin", "photogrammetry"]
+  - name: Aqore Nepal
+    slug: aqore-nepal
+    website: "https://www.aqore.com.np"
+    description: Kathmandu-based development and support center for Aqore, a staffing-software company co-founded by Nepali entrepreneurs, serving US/Canada staffing clients.
+    categories: ["enterprise-software", "hrtech"]
+    headquarters: "New Baneshwor, Kathmandu, Nepal"
+    nepal_office: true
+    nepali_founder: true
+    company_type: international
+    founded: 2019
+    employees_nepal: 41-50
+    linkedin: "https://np.linkedin.com/company/aqore-nepal"
+    github: null
+    careers: "https://www.aqore.com.np/careers/"
+    verified: true
+    tags: ["hrtech", "staffing-software", "erp"]
   - name: aQysta
     slug: aqysta
     website: "https://aqysta.com"
@@ -99,6 +131,22 @@ companies:
     careers: null
     verified: true
     tags: ["irrigation", "agritech", "water", "hardware"]
+  - name: Bajra Technologies
+    slug: bajra-technologies
+    website: "https://bajratechnologies.com"
+    description: Nepal-founded software outsourcing firm offering custom development, staff augmentation, and product outsourcing from Kathmandu and New York.
+    categories: ["outsourcing", "web-development", "mobile-development"]
+    headquarters: "New York, NY, USA"
+    nepal_office: Kathmandu
+    nepali_founder: true
+    company_type: outsourcing
+    founded: 2011
+    employees_nepal: null
+    linkedin: "https://www.linkedin.com/company/bajratechnologies"
+    github: null
+    careers: "https://bajratechnologies.com/jobs"
+    verified: true
+    tags: ["software-outsourcing", "staff-augmentation", "mobile-apps", "web-development"]
   - name: Bhoos
     slug: bhoos
     website: "https://bhoos.com"
@@ -115,6 +163,38 @@ companies:
     careers: "https://bhoos.com/careers"
     verified: true
     tags: ["mobile-games", "card-games", "call-break", "marriage-game"]
+  - name: Bidhee
+    slug: bidhee
+    website: "https://bidhee.com"
+    description: Kathmandu-based software company providing ERP, HR/payroll, and web/mobile development to 1,000+ clients across six countries.
+    categories: ["enterprise-software"]
+    headquarters: "Kathmandu, Nepal"
+    nepal_office: true
+    nepali_founder: true
+    company_type: enterprise
+    founded: 2014
+    employees_nepal: null
+    linkedin: "https://www.linkedin.com/company/bidhee/"
+    github: null
+    careers: "https://bidhee.com/career"
+    verified: true
+    tags: ["erp", "hr-payroll", "web-development", "mobile-development"]
+  - name: BitsKraft
+    slug: bitskraft
+    website: "https://bitskraft.com"
+    description: Kathmandu-headquartered software engineering firm delivering ML/AI, big data, cloud, and IoT solutions with offices in Nepal, Bangladesh, and USA.
+    categories: ["outsourcing", "machine-learning", "artificial-intelligence"]
+    headquarters: "Kathmandu, Nepal"
+    nepal_office: true
+    nepali_founder: true
+    company_type: outsourcing
+    founded: 2010
+    employees_nepal: null
+    linkedin: "https://np.linkedin.com/company/bitskraft-nepal"
+    github: null
+    careers: "https://bitskraft.com/career/"
+    verified: true
+    tags: ["machine-learning", "big-data", "cloud", "iot", "software-engineering"]
   - name: Bottle Technology
     slug: "bottle-technology"
     website: "https://bottletechnology.com.np"
@@ -371,6 +451,22 @@ companies:
     careers: "https://careers.daraz.com"
     verified: true
     tags: ["ecommerce", "marketplace", "alibaba", "online-shopping"]
+  - name: DataHub Nepal
+    slug: datahub-nepal
+    website: "https://datahub.com.np"
+    description: Carrier-neutral data center and cloud provider in Kathmandu/Butwal since 2012; operates YetiCloud.ai, Nepal's first GPU-as-a-service platform.
+    categories: ["cloud-devops", "artificial-intelligence"]
+    headquarters: "Kathmandu, Nepal"
+    nepal_office: true
+    nepali_founder: true
+    company_type: enterprise
+    founded: 2012
+    employees_nepal: 51-200
+    linkedin: "https://np.linkedin.com/company/data-hub-private-limited"
+    github: null
+    careers: null
+    verified: true
+    tags: ["gpu-cloud", "data-center", "cloud-infrastructure", "ai-infrastructure", "nepal"]
   - name: Deerwalk
     slug: deerwalk
     website: "https://www.deerwalk.com"
@@ -467,6 +563,22 @@ companies:
     careers: "https://docsumo.com/careers"
     verified: true
     tags: ["document-AI", "OCR", "IDP", "SaaS", "Sequoia-backed"]
+  - name: Dogma Group
+    slug: dogma-group
+    website: "https://dogmagroup.co.uk"
+    description: UK-headquartered CRM/ERP consulting firm (Dynamics 365, Salesforce) with a software engineering office in Bafal, Kathmandu, Nepal.
+    categories: ["enterprise-software", "consulting"]
+    headquarters: "London, United Kingdom"
+    nepal_office: "Bafal, Kathmandu"
+    nepali_founder: false
+    company_type: international
+    founded: 2004
+    employees_nepal: null
+    linkedin: "https://uk.linkedin.com/company/dogmagroup"
+    github: null
+    careers: "https://dogmagroup.co.uk/career/"
+    verified: true
+    tags: ["crm", "erp", "microsoft-dynamics", "salesforce", "outsourcing-office"]
   - name: Duplex Tech
     slug: "duplex-tech"
     website: "https://duplextech.com"
@@ -883,6 +995,22 @@ companies:
     careers: null
     verified: true
     tags: ["mental-health", "therapy", "counseling", "teleconsultation", "wellness"]
+  - name: Himalaya AI Labs
+    slug: himalaya-ai-labs
+    website: "https://www.himalayaai.org"
+    description: Nepal-headquartered non-profit AI research lab building open-source foundation models and datasets for the Nepali language.
+    categories: ["artificial-intelligence", "machine-learning", "research"]
+    headquarters: Nepal
+    nepal_office: true
+    nepali_founder: true
+    company_type: ngo
+    founded: null
+    employees_nepal: ~10
+    linkedin: null
+    github: "https://github.com/HimalayaAI"
+    careers: null
+    verified: true
+    tags: ["nepali-nlp", "open-source", "llm", "foundation-models", "research-lab"]
   - name: Home Automation Nepal
     slug: "home-automation-nepal"
     website: "https://homeautomationnepal.com"
@@ -1027,6 +1155,22 @@ companies:
     careers: "https://khalti.com/careers"
     verified: true
     tags: ["digital-wallet", "payments", "PSP", "NRB-licensed", "mobile-payment"]
+  - name: Kimbu Tech
+    slug: kimbu-tech
+    website: "https://www.kimbutech.com"
+    description: Kathmandu-based software outsourcing company led by CEO Karvika Thapa, serving clients in Israel and the US with a focus on women in tech.
+    categories: ["outsourcing", "web-development"]
+    headquarters: "Kathmandu, Nepal"
+    nepal_office: true
+    nepali_founder: true
+    company_type: outsourcing
+    founded: 2018
+    employees_nepal: 10-50
+    linkedin: "https://np.linkedin.com/company/kimbu-tech"
+    github: null
+    careers: null
+    verified: true
+    tags: ["women-in-tech", "software-maintenance", "database-administration"]
   - name: Labrys
     slug: labrys
     website: "https://labrys.io"
@@ -1107,6 +1251,22 @@ companies:
     careers: "https://logicabeans.com/careers"
     verified: true
     tags: ["outsourcing", "staff-augmentation", "MVP", "agile"]
+  - name: Logictive Solutions
+    slug: logictive-solutions
+    website: "https://www.logictive.solutions"
+    description: Kathmandu-based IT outsourcing company providing AI data annotation, insurance data migration, and remote talent solutions for global clients.
+    categories: ["outsourcing", "data-annotation"]
+    headquarters: "Kathmandu, Nepal"
+    nepal_office: true
+    nepali_founder: true
+    company_type: outsourcing
+    founded: 2022
+    employees_nepal: null
+    linkedin: "https://np.linkedin.com/company/logictive-solutions"
+    github: null
+    careers: "https://www.logictive.solutions"
+    verified: true
+    tags: ["data-annotation", "outsourcing", "insurance-data-migration", "computer-vision", "nlp"]
   - name: LogPoint
     slug: logpoint
     website: "https://logpoint.com"
@@ -1123,6 +1283,22 @@ companies:
     careers: null
     verified: true
     tags: ["cybersecurity", "siem", "security-analytics"]
+  - name: LotusSoft
+    slug: lotussoft
+    website: "https://lotussoft.com.np"
+    description: Lalitpur-based software house building custom web, mobile, and business management applications (ERP, HMS, pharmacy, retail) for local and international clients.
+    categories: ["web-development", "enterprise-software"]
+    headquarters: "Kupondole, Lalitpur, Nepal"
+    nepal_office: true
+    nepali_founder: true
+    company_type: startup
+    founded: 2017
+    employees_nepal: 11-50
+    linkedin: "https://www.linkedin.com/company/lotussoft-it/"
+    github: null
+    careers: "https://lotussoft.com.np/careers"
+    verified: true
+    tags: ["web-development", "erp", "outsourcing"]
   - name: Maitri Service Health
     slug: "maitri-service-health"
     website: "https://maitriservicehealth.com"
@@ -1363,6 +1539,22 @@ companies:
     careers: null
     verified: true
     tags: ["ai", "hrtech", "payroll", "global-hr"]
+  - name: Novelty Technology
+    slug: novelty-technology
+    website: "https://noveltytech.ai"
+    description: US software company with a Kathmandu engineering office serving healthcare and financial-sector clients.
+    categories: ["outsourcing", "healthtech"]
+    headquarters: "Charlotte, North Carolina, USA"
+    nepal_office: "New Baneshwor, Kathmandu"
+    nepali_founder: false
+    company_type: international
+    founded: 2012
+    employees_nepal: null
+    linkedin: "https://www.linkedin.com/company/novelty-technology"
+    github: null
+    careers: null
+    verified: true
+    tags: ["custom-software", "healthtech", "cloud-devops"]
   - name: Now CFO
     slug: "now-cfo"
     website: "https://nowcfo.com.np"
@@ -1395,6 +1587,22 @@ companies:
     careers: null
     verified: true
     tags: ["data-science", "ai", "machine-learning", "analytics"]
+  - name: OmnicomMediaGroup Nepal
+    slug: omnicommediagroup-nepal
+    website: "https://omnicommediagroup.com.np"
+    description: Kathmandu offshore digital media center for OmnicomMediaGroup Australia, providing software development, BI, and digital marketing support.
+    categories: ["media-tech", "outsourcing"]
+    headquarters: "Sydney, Australia"
+    nepal_office: Kathmandu
+    nepali_founder: false
+    company_type: international
+    founded: null
+    employees_nepal: 300+
+    linkedin: "https://np.linkedin.com/company/omgnepal"
+    github: null
+    careers: "https://omnicommediagroup.com.np/career/"
+    verified: true
+    tags: ["media", "advertising", "offshoring", "business-intelligence"]
   - name: Outcode
     slug: outcode
     website: "https://outcode.com.np"
@@ -1491,6 +1699,38 @@ companies:
     careers: null
     verified: true
     tags: ["edtech", "AI", "LMS", "personalized-learning"]
+  - name: Prixa Technologies
+    slug: prixa-technologies
+    website: "https://prixa.net"
+    description: Lalitpur-based technology company building web platforms, cloud services, and Nepali-language AI products; won National ICT Innovation Award.
+    categories: ["enterprise-software", "artificial-intelligence"]
+    headquarters: "Jawalakhel, Lalitpur, Nepal"
+    nepal_office: true
+    nepali_founder: true
+    company_type: startup
+    founded: 2017
+    employees_nepal: null
+    linkedin: "https://www.linkedin.com/company/prixa"
+    github: null
+    careers: "https://prixa.net/careers/"
+    verified: true
+    tags: ["cms", "hrm", "nepali-language-ai", "cloud"]
+  - name: Probits
+    slug: probits
+    website: "https://www.probits.com.au"
+    description: Sydney-headquartered software development agency that builds engineering teams and software products using an offshore team based in Lalitpur, Nepal.
+    categories: ["outsourcing", "web-development", "mobile-development"]
+    headquarters: "Sydney, New South Wales, Australia"
+    nepal_office: Lalitpur
+    nepali_founder: false
+    company_type: international
+    founded: 2022
+    employees_nepal: null
+    linkedin: "https://www.linkedin.com/company/probits-au"
+    github: null
+    careers: "https://probits.com.au"
+    verified: true
+    tags: ["outsourcing", "offshore-team", "web-development", "mobile-development"]
   - name: Programiz
     slug: programiz
     website: "https://www.programiz.com"
@@ -1619,6 +1859,22 @@ companies:
     careers: null
     verified: true
     tags: ["HRMS", "payroll", "HR-software", "hire-to-retire"]
+  - name: SAGEA
+    slug: sagea
+    website: "https://www.sagea.space"
+    description: Bhaktapur-based research-first AI company building frontier AI models and the Helios digital identity/KYC verification engine.
+    categories: ["artificial-intelligence", "generative-ai"]
+    headquarters: "Bhaktapur, Nepal"
+    nepal_office: true
+    nepali_founder: true
+    company_type: startup
+    founded: 2025
+    employees_nepal: null
+    linkedin: "https://www.linkedin.com/company/sagea"
+    github: "https://github.com/comethrusws"
+    careers: null
+    verified: true
+    tags: ["artificial-intelligence", "kyc", "identity-verification", "ocr", "foundation-models"]
   - name: Sastodeal
     slug: sastodeal
     website: "https://www.sastodeal.com"
@@ -1635,6 +1891,38 @@ companies:
     careers: "https://www.sastodeal.com/careers"
     verified: true
     tags: ["ecommerce", "marketplace", "online-shopping", "IME-group"]
+  - name: Simjung
+    slug: simjung
+    website: "https://simjung.com.np"
+    description: Kathmandu-based BPO/KPO and software engineering agency founded by Srijesh Gyawali, providing offshore teams and back-office services.
+    categories: ["outsourcing", "data-annotation"]
+    headquarters: "Kathmandu, Nepal"
+    nepal_office: true
+    nepali_founder: true
+    company_type: outsourcing
+    founded: 2020
+    employees_nepal: null
+    linkedin: "https://np.linkedin.com/company/simjung-pvt-ltd"
+    github: null
+    careers: null
+    verified: true
+    tags: ["bpo", "kpo", "data-annotation", "offshore-teams"]
+  - name: Smart Data Solutions
+    slug: smart-data-solutions
+    website: "https://www.sdata.us"
+    description: US healthcare workflow automation company headquartered in Eagan, MN with a registered software development office in Lalitpur, Nepal.
+    categories: ["healthtech", "outsourcing"]
+    headquarters: "Eagan, Minnesota, USA"
+    nepal_office: Lalitpur
+    nepali_founder: false
+    company_type: international
+    founded: null
+    employees_nepal: null
+    linkedin: "https://np.linkedin.com/company/smart-data-solutions"
+    github: null
+    careers: "https://www.sdata.us/careers"
+    verified: true
+    tags: ["healthtech", "claims-processing", "edi", "automation"]
   - name: Smart Studio
     slug: "smart-studio"
     website: "https://smartstudio.com.np"
@@ -1731,6 +2019,22 @@ companies:
     careers: null
     verified: true
     tags: ["outsourcing", "software"]
+  - name: Tech Jar
+    slug: tech-jar
+    website: "https://techjar.com.np"
+    description: Kathmandu-based software outsourcing company offering web, mobile, ML, and QA development services led by Nepali founders.
+    categories: ["outsourcing", "web-development", "mobile-development"]
+    headquarters: "Kathmandu, Nepal"
+    nepal_office: true
+    nepali_founder: true
+    company_type: outsourcing
+    founded: null
+    employees_nepal: 2-10
+    linkedin: "https://np.linkedin.com/company/tech-jar-pvt-ltd"
+    github: null
+    careers: null
+    verified: true
+    tags: ["staff-augmentation", "flutter", "react-native", "saas"]
   - name: TechVortex
     slug: techvortex
     website: "https://techvortex.com.np"
@@ -1763,6 +2067,22 @@ companies:
     careers: null
     verified: true
     tags: ["telemedicine", "healthtech", "NMC-doctors", "teleconsultation"]
+  - name: Teslatech
+    slug: teslatech
+    website: "https://teslatech.com.np"
+    description: Lalitpur mobile game studio founded by Sujan Shakya; makes Callbreak, the first Nepali app to hit 100M Google Play downloads.
+    categories: ["gaming", "mobile-development"]
+    headquarters: "Dhobighat, Lalitpur, Nepal"
+    nepal_office: true
+    nepali_founder: true
+    company_type: startup
+    founded: 2014
+    employees_nepal: null
+    linkedin: "https://np.linkedin.com/company/teslatech-nepal"
+    github: null
+    careers: "https://teslatech.com.np/careers/"
+    verified: true
+    tags: ["mobile-games", "callbreak", "unity"]
   - name: ThreatNix
     slug: threatnix
     website: "https://threatnix.io"
@@ -1939,6 +2259,22 @@ companies:
     careers: "https://vivasoftltd.com/careers"
     verified: true
     tags: ["outsourcing", "blockchain", "AI", "Web3", "DeFi", "mobile"]
+  - name: Vrit Technologies
+    slug: vrit-technologies
+    website: "https://vrittechnologies.com"
+    description: Kathmandu IT services company providing software development, staff augmentation, AI, cybersecurity, DevOps, and cloud solutions, with a secondary office in Sydney.
+    categories: ["outsourcing", "cybersecurity", "cloud-devops"]
+    headquarters: "Kathmandu, Nepal"
+    nepal_office: true
+    nepali_founder: true
+    company_type: outsourcing
+    founded: 2019
+    employees_nepal: 51-200
+    linkedin: "https://np.linkedin.com/company/vrittech"
+    github: null
+    careers: "https://vrittechnologies.com/career"
+    verified: true
+    tags: ["outsourcing", "cybersecurity", "devops", "ai"]
   - name: Websoft Technology Nepal
     slug: "websoft-technology"
     website: "https://websoft.com.np"

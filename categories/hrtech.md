@@ -8,6 +8,7 @@ Nepal's HRTech sector is led by Nimble HRMS, which manages 300,000+ employees ac
 
 | Company | Description | Type | Careers |
 |---------|-------------|------|---------|
+| [Aqore Nepal](../companies/aqore-nepal.md) | Staffing-software ERP for US/Canada staffing agencies | International | [Apply](https://www.aqore.com.np/careers/) |
 | [Hajir HRMS](../companies/hajir-hrms.md) | Attendance, leave, payroll, and performance management SaaS | Startup | — |
 | [Nimble HRMS](../companies/nimble-hrms.md) | Nepal's best-selling HRMS since 2010; 300,000+ employees | Enterprise | [Apply](https://nimble.com.np/careers) |
 | [RealHRsoft](../companies/realhrsoft.md) | Cloud HRMS for payroll and employee management | Startup | — |

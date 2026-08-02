@@ -14,6 +14,8 @@ Nepal's HealthTech sector ranges from US-listed analytics giants like Cotiviti a
 | [Happy Minds](../companies/happy-minds.md) | Mental health counseling and psychotherapy platform | Startup | Kathmandu | — |
 | [Leapfrog Technology](../companies/leapfrog-technology.md) | Software engineering for global HealthTech clients | Enterprise | Kathmandu | [Apply](https://www.lftechnology.com/careers) |
 | [Mero Hospital](../companies/mero-hospital.md) | Online healthcare consultation and appointment booking | Startup | Kathmandu | — |
+| [Novelty Technology](../companies/novelty-technology.md) | US healthtech/fintech custom software company | International | Kathmandu | — |
+| [Smart Data Solutions](../companies/smart-data-solutions.md) | US healthcare claims automation and EDI processing | International | Lalitpur | [Apply](https://www.sdata.us/careers) |
 | [TeleUpachar](../companies/teleupachar.md) | Telemedicine with 100+ NMC-registered doctors | Startup | Kathmandu | — |
 
 ## Key Facts
